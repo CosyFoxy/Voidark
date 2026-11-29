@@ -24,7 +24,7 @@ zone_voidark_delta_urban = {
         ZONE_BUILDINGS_TYPE = small
         UNLOCK = ""
         TIER = delta
-        POTENTIAL = "voidark_not_mind_meld_nor_flusion = yes"
+        POTENTIAL = "owner? = { NOT = { has_menace_perk = menp_behemoth_mind_meld } }"
         TECHNOLOGY = "tech_voidark_delta"
     }
 
@@ -1665,7 +1665,7 @@ zone_voidark_delta_museum = {
         xhk_worldark_amenities
     }
 
-    swap_type = district_voidark_delta_amenities_museum
+    swap_type = district_voidark_delta_museum
     swap_type_weight = 5
 
     ai_weight_coefficient = 0.5
@@ -1709,7 +1709,7 @@ zone_voidark_delta_museum_dystopian = {
         xhk_worldark_amenities
     }
 
-    swap_type = district_voidark_delta_amenities_museum_dystopian
+    swap_type = district_voidark_delta_museum_dystopian
     swap_type_weight = 5
 
     ai_weight_coefficient = 0.5
