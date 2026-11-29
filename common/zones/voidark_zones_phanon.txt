@@ -342,7 +342,7 @@ zone_voidark_phanon_foundry = {
 }
 
 zone_voidark_phanon_voidforge = {
-    icon = GFX_district_specialization_voidark_phanon_foundry
+    icon = GFX_district_specialization_voidark_phanon_utilbay
     inline_script = {
         script = voidark/zones/parts/basics_zones
         NUM_BUILDINGS = 3

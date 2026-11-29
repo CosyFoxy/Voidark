@@ -72,7 +72,7 @@ district_voidark_delta_factory = {
         OVERLAY_ICON = GFX_district_consumer_goods
     }
     inline_script = {
-        script = voidark/districts/flavor/voidark_single_flavor
+        script = voidark/districts/flavor/voidark_single_flavor_factory
         TIER = delta
         TYPE = factory
     }

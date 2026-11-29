@@ -203,6 +203,9 @@
  district_voidark_delta_factory_desc:0 "$district_xhk_worldark_factory_desc$"
  district_voidark_delta_factory_plural:0 "§E$concept_delta_tier$ $district_xhk_worldark_foundry_plural$§!"
  flavor_district_voidark_delta_factory:0 "§Y$flavor_xhk_worldark_factory_name$§!"
+ flavor_district_voidark_delta_infiltration:0 "§YSurveillance Manufacture§!"
+ flavor_district_voidark_delta_propaganda:0 "§YIdeological Expression§!"
+ flavor_district_voidark_delta_infiltration_propaganda:0 "§YPopulation Manipulation Center§!"
 
  district_voidark_delta_trade:0 "§E$concept_delta_tier$ $district_xhk_worldark_trade$§!"
  district_voidark_delta_trade_desc:0 "$district_ark_waystation_trade_flavor_desc$"

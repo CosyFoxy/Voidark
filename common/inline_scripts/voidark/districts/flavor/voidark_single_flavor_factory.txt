@@ -1,0 +1,19 @@
+triggered_name = {
+    trigger = { has_voidark_infiltration_zone = { TIER = $TIER$} }
+    text = flavor_district_voidark_$TIER$_$TYPE$
+}
+
+triggered_name = {
+    trigger = { has_voidark_infiltration_zone = { TIER = $TIER$ } }
+    text = flavor_district_voidark_$TIER$_infiltration
+}
+
+triggered_name = {
+    trigger = { has_voidark_propaganda_zone = { TIER = $TIER$ } }
+    text = flavor_district_voidark_$TIER$_propaganda
+}
+
+triggered_name = {
+    trigger = { has_voidark_infiltration_propaganda_zone = { TIER = $TIER$ } }
+    text = flavor_district_voidark_$TIER$_infiltration_propaganda
+}

@@ -341,7 +341,7 @@ zone_voidark_stellarite_foundry = {
 }
 
 zone_voidark_stellarite_voidforge = {
-    icon = GFX_district_specialization_voidark_stellarite_foundry
+    icon = GFX_district_specialization_voidark_stellarite_utilbay
     inline_script = {
         script = voidark/zones/parts/basics_zones
         NUM_BUILDINGS = 3

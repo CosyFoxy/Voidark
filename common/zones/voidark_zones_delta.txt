@@ -341,7 +341,7 @@ zone_voidark_delta_foundry = {
 }
 
 zone_voidark_delta_voidforge = {
-    icon = GFX_district_specialization_voidark_delta_foundry
+    icon = GFX_district_specialization_voidark_delta_utilbay
     inline_script = {
         script = voidark/zones/parts/basics_zones
         NUM_BUILDINGS = 3

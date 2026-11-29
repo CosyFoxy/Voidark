@@ -369,6 +369,18 @@ has_voidark_infiltration_gestalt_zone = {
     }
 }
 
+has_voidark_propaganda_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_propaganda
+    }
+}
+
+has_voidark_infiltration_propaganda_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_infiltration_propaganda
+    }
+}
+
 
 has_base_museum_zone = {
     OR = {
