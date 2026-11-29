@@ -1,0 +1,6 @@
+triggered_planet_modifier = {
+    potential = { always = yes }
+    planet_soldiers_acot_sr_dark_energy_upkeep_add = 1
+    planet_soldiers_aot_sr_runic_power_upkeep_add = 0.5
+    planet_soldiers_acot_sr_stellarite_upkeep_add = 0.25
+}

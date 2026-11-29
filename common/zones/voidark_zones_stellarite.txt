@@ -2176,6 +2176,7 @@ zone_voidark_stellarite_ordinance_naval = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = stellarite
+        TYPE = naval
     }
 
     inline_script = {
@@ -2216,6 +2217,7 @@ zone_voidark_stellarite_ordinance_missile = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = stellarite
+        TYPE = missile
     }
 
     inline_script = {
@@ -2256,6 +2258,7 @@ zone_voidark_stellarite_ordinance_kinetic = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = stellarite
+        TYPE = kinetic
     }
 
     inline_script = {
@@ -2297,6 +2300,7 @@ zone_voidark_stellarite_ordinance_energy = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = stellarite
+        TYPE = energy
     }
 
     inline_script = {
@@ -2337,6 +2341,7 @@ zone_voidark_stellarite_ordinance_strike_craft = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = stellarite
+        TYPE = strike_craft
     }
 
     inline_script = {
@@ -2385,6 +2390,7 @@ zone_voidark_stellarite_ordinance_full_batteries = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = stellarite
+        TYPE = full_batteries
     }
 
     inline_script = {

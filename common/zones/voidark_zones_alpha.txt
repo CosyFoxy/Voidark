@@ -2156,6 +2156,7 @@ zone_voidark_alpha_ordinance_naval = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = alpha
+        TYPE = naval
     }
 
     inline_script = {
@@ -2195,6 +2196,7 @@ zone_voidark_alpha_ordinance_missile = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = alpha
+        TYPE = missile
     }
 
     inline_script = {
@@ -2234,6 +2236,7 @@ zone_voidark_alpha_ordinance_kinetic = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = alpha
+        TYPE = kinetic
     }
 
     inline_script = {
@@ -2274,6 +2277,7 @@ zone_voidark_alpha_ordinance_energy = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = alpha
+        TYPE = energy
     }
 
     inline_script = {
@@ -2313,6 +2317,7 @@ zone_voidark_alpha_ordinance_strike_craft = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = alpha
+        TYPE = strike_craft
     }
 
     inline_script = {
@@ -2361,6 +2366,7 @@ zone_voidark_alpha_ordinance_full_batteries = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = alpha
+        TYPE = full_batteries
     }
 
     inline_script = {

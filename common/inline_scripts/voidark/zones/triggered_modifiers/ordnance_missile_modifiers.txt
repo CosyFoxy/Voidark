@@ -1,0 +1,7 @@
+#MISSILE
+triggered_planet_modifier = {
+    potential = { always = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_volatile_motes_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    weapon_explosive_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+}

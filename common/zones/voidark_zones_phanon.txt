@@ -2173,6 +2173,7 @@ zone_voidark_phanon_ordinance_naval = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = phanon
+        TYPE = naval
     }
 
     inline_script = {
@@ -2213,6 +2214,7 @@ zone_voidark_phanon_ordinance_missile = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = phanon
+        TYPE = missile
     }
 
     inline_script = {
@@ -2253,6 +2255,7 @@ zone_voidark_phanon_ordinance_kinetic = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = phanon
+        TYPE = kinetic
     }
 
     inline_script = {
@@ -2294,6 +2297,7 @@ zone_voidark_phanon_ordinance_energy = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = phanon
+        TYPE = energy
     }
 
     inline_script = {
@@ -2334,6 +2338,7 @@ zone_voidark_phanon_ordinance_strike_craft = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = phanon
+        TYPE = strike_craft
     }
 
     inline_script = {
@@ -2382,6 +2387,7 @@ zone_voidark_phanon_ordinance_full_batteries = {
     inline_script = {
         script = voidark/zones/ordnance_triggered_modifiers
         TIER = phanon
+        TYPE = full_batteries
     }
 
     inline_script = {
