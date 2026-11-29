@@ -64,7 +64,8 @@
  mod_planet_giga_dark_matter_weavers_acot_sr_stellarite_produces_add:0 "£acot_sr_stellarite£ $produced_per_pop_group_unit$ $giga_planet_giga_dark_matter_weavers_mod_suffix$"
  mod_planet_giga_dark_matter_weavers_aot_sr_runic_power_produces_mult:0 "£aot_sr_runic_power£ $produced_from$ $giga_planet_giga_dark_matter_weavers_mod_suffix$"
  mod_planet_soldiers_acot_sr_dark_energy_upkeep_add:0 "£acot_sr_dark_energy£ $upkeep_per_pop_group_unit$ $giga_planet_soldiers_mod_suffix$"
-
+ mod_planet_soldiers_aot_sr_runic_power_upkeep_add:0 "£aot_sr_runic_power£ $upkeep_per_pop_group_unit$ $giga_planet_soldiers_mod_suffix$"
+ mod_planet_soldiers_acot_sr_stellarite_upkeep_add:0 "£acot_sr_stellarite£ $upkeep_per_pop_group_unit$ $giga_planet_soldiers_mod_suffix$"
 
  #TECH --------------------------------------------------
 

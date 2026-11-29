@@ -13,5 +13,5 @@ triggered_district_country_modifier = {
     potential = {
         always = yes
     }
-    specimens_produces_mult = @[xhk_worldark_museum_dystopian_specimen_per_district*$TIER$_mult]
+    specimens_produces_mult = @[xhk_worldark_museum_dystopian_specimen_per_district*$TIER$_mult*extra_upkeep_nerf]
 }

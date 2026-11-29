@@ -1,0 +1,73 @@
+#NAVAL
+triggered_planet_modifier = {
+    potential = { soldier_is_shipwright_trigger = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.5*extra_upkeep_nerf*$TIER$_mult]
+    naval_cap_from_shipwright = @arkship_zone_naval_cap_from_shipwright
+    ship_build_speed_from_shipwright = @[ arkship_zone_build_speed_from_shipwright * 2 * $TIER$_expo ]
+}
+
+#MISSILE
+triggered_planet_modifier = {
+    potential = { soldier_is_missile_crew_trigger = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_volatile_motes_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    weapon_explosive_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+}
+
+#KINETIC
+triggered_planet_modifier = {
+    potential = { soldier_is_ammunition_loader_trigger = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_volatile_motes_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    weapon_kinetic_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+}
+
+#ENERGY
+triggered_planet_modifier = {
+    potential = { soldier_is_laser_gunner_trigger = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_rare_crystals_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    weapon_energy_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+}
+
+#STRIKE CRAFT
+triggered_planet_modifier = {
+    potential = { soldier_is_flight_deck_crew_trigger = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_exotic_gases_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    weapon_strike_craft_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+}
+
+#FULL BATTERIES
+triggered_planet_modifier = {
+    potential = { is_full_battery_zone_trigger = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_rare_crystals_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_exotic_gases_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    planet_soldiers_volatile_motes_upkeep_add = @[0.3*extra_upkeep_nerf*$TIER$_mult]
+    weapon_strike_craft_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+    weapon_kinetic_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+    weapon_explosive_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+    weapon_energy_from_soldiers = @[ arkship_zone_weapon_damage_from_soldiers * 2 * $TIER$_expo ]
+}
+
+#ACOT RESOURCE UPKEEP
+triggered_planet_modifier = {
+    potential = { has_voidark_ordnance_zone = { TIER = delta } }
+    planet_soldiers_acot_sr_dark_energy_upkeep_add = 0.25
+}
+triggered_planet_modifier = {
+    potential = { has_voidark_ordnance_zone = { TIER = alpha } }
+    planet_soldiers_acot_sr_dark_energy_upkeep_add = 0.5
+}
+triggered_planet_modifier = {
+    potential = { has_voidark_ordnance_zone = { TIER = phanon } }
+    planet_soldiers_acot_sr_dark_energy_upkeep_add = 0.75
+    planet_soldiers_aot_sr_runic_power_upkeep_add = 0.25
+}
+triggered_planet_modifier = {
+    potential = { has_voidark_ordnance_zone = { TIER = stellarite } }
+    planet_soldiers_acot_sr_dark_energy_upkeep_add = 1
+    planet_soldiers_aot_sr_runic_power_upkeep_add = 0.5
+    planet_soldiers_acot_sr_stellarite_upkeep_add = 0.25
+}

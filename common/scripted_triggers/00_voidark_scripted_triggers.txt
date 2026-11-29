@@ -421,3 +421,28 @@ has_voidark_deep_sleep_zone = {
         zone = zone_voidark_$TIER$_deep_sleep
     }
 }
+
+is_full_battery_zone_trigger = {
+    colony? = {
+        OR = {
+            has_zone = { zone = zone_xhk_worldark_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_delta_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_alpha_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_phanon_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_stellarite_ordinance_full_batteries }
+        }
+    }
+}
+
+has_voidark_ordnance_zone = {
+    colony? = {
+        OR = {
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_energy }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_naval }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_kinetic }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_missile }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_strike_craft}
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_full_batteries }
+        }
+    }
+}

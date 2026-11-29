@@ -39,6 +39,6 @@ triggered_planet_modifier = {
         always = yes
     }
     modifier = {
-        planet_farmers_energy_upkeep_add = @[0.20*$TIER$_mult]
+        planet_farmers_energy_upkeep_add = @[0.20*$TIER$_mult*extra_upkeep_nerf]
     }
 }

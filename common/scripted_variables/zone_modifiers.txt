@@ -64,4 +64,11 @@
 @alpha_mult = 3
 @phanon_mult = 4
 @stellarite_mult = 5
+
+@delta_expo = 1
+@alpha_expo = 2
+@phanon_expo = 4
+@stellarite_expo = 8
+
+@extra_upkeep_nerf = 8
 #LOAD BEARING EOF
