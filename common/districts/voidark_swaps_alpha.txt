@@ -71,7 +71,7 @@ district_voidark_alpha_factory = {
         OVERLAY_ICON = GFX_district_consumer_goods
     }
     inline_script = {
-        script = voidark/districts/flavor/voidark_single_flavor
+        script = voidark/districts/flavor/voidark_single_flavor_factory
         TIER = alpha
         TYPE = factory
     }
@@ -409,6 +409,40 @@ district_voidark_alpha_amenities_dystopian = {
         script = voidark/districts/flavor/voidark_single_flavor
         TIER = alpha
         TYPE = amenities_dystopian
+    }
+}
+
+## Museum
+district_voidark_alpha_museum = {
+    icon = district_voidark_alpha_museum
+    inline_script = {
+        script = voidark/districts/parts/base_swap_districts
+        GRIDBOX = district_arcology_leisure
+        BACKGROUND = district_voidark_alpha_museum
+        OVERLAY_ICON = GFX_xhk_worldark_specimen_spec
+    }
+    inline_script = {
+        script = voidark/districts/flavor/voidark_single_flavor
+        TIER = alpha
+        TYPE = museum
+    }
+}
+
+## Museum Dystopian
+district_voidark_alpha_museum_dystopian = {
+    icon = district_voidark_alpha_museum
+    inline_script = {
+        script = voidark/districts/parts/base_swap_districts
+        GRIDBOX = district_arcology_leisure
+        BACKGROUND = district_voidark_alpha_museum
+        OVERLAY_ICON = GFX_xhk_worldark_specimen_spec
+    }
+
+    shared_capacity_modifier = district_xhk_worldark_amenities_dystopian
+    inline_script = {
+        script = voidark/districts/flavor/voidark_single_flavor
+        TIER = alpha
+        TYPE = museum_dystopian
     }
 }
 

@@ -1,0 +1,7 @@
+#NAVAL
+triggered_planet_modifier = {
+    potential = { always = yes }
+    planet_soldiers_alloys_upkeep_add = @[0.5*extra_upkeep_nerf*$TIER$_mult]
+    naval_cap_from_shipwright = @arkship_zone_naval_cap_from_shipwright
+    ship_build_speed_from_shipwright = @[ arkship_zone_build_speed_from_shipwright * 2 * $TIER$_expo ]
+}

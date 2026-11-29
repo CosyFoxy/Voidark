@@ -345,14 +345,116 @@ has_voidark_survey_zone = {
 }
 
 
-has_base_forgery_zone = {
+has_base_infiltration_zone = {
     has_zone = {
-        zone = zone_xhk_worldark_forgery
+        zone = zone_xhk_worldark_infiltration
     }
 }
 
-has_voidark_forgery_zone = {
+has_base_infiltration_gestalt_zone = {
     has_zone = {
-        zone = zone_voidark_$TIER$_forgery
+        zone = zone_xhk_worldark_infiltration
+    }
+}
+
+has_voidark_infiltration_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_infiltration
+    }
+}
+
+has_voidark_infiltration_gestalt_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_infiltration_gestalt
+    }
+}
+
+has_voidark_propaganda_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_propaganda
+    }
+}
+
+has_voidark_infiltration_propaganda_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_infiltration_propaganda
+    }
+}
+
+
+has_base_museum_zone = {
+    OR = {
+        has_zone = {
+            zone = zone_xhk_worldark_museum
+        }
+        has_zone = {
+            zone = zone_xhk_worldark_museum_dystopian
+        }
+        has_zone = {
+            zone = zone_xhk_worldark_museum_gestalt
+        }
+    }
+}
+
+has_voidark_museum_zone = {
+    OR = {
+        has_zone = {
+            zone = zone_voidark_$TIER$_museum
+        }
+        has_zone = {
+            zone = zone_voidark_$TIER$_museum_dystopian
+        }
+        has_zone = {
+            zone = zone_voidark_$TIER$_museum_gestalt
+        }
+    }
+}
+
+has_base_vivarium_zone = {
+    has_zone = {
+        zone = zone_xhk_worldark_vivarium
+    }
+}
+
+has_voidark_vivarium_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_vivarium
+    }
+}
+
+has_base_storage_zone = {
+    has_zone = {
+        zone = zone_xhk_worldark_storage
+    }
+}
+
+has_voidark_deep_sleep_zone = {
+    has_zone = {
+        zone = zone_voidark_$TIER$_deep_sleep
+    }
+}
+
+is_full_battery_zone_trigger = {
+    colony? = {
+        OR = {
+            has_zone = { zone = zone_xhk_worldark_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_delta_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_alpha_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_phanon_ordinance_full_batteries }
+            has_zone = { zone = zone_voidark_stellarite_ordinance_full_batteries }
+        }
+    }
+}
+
+has_voidark_ordnance_zone = {
+    colony? = {
+        OR = {
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_energy }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_naval }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_kinetic }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_missile }
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_strike_craft}
+            has_zone = { zone = zone_voidark_$TIER$_ordinance_full_batteries }
+        }
     }
 }

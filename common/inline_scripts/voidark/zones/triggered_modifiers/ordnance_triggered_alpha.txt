@@ -1,0 +1,4 @@
+triggered_planet_modifier = {
+    potential = { always = yes }
+    planet_soldiers_acot_sr_dark_energy_upkeep_add = 0.5
+}

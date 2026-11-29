@@ -1,0 +1,9 @@
+#JOB MODIFIERS
+inline_script = {
+    script = voidark/zones/triggered_modifiers/ordnance_$TYPE$_modifiers
+    TIER = $TIER$
+}
+#ACOT RESOURCE UPKEEP
+inline_script = {
+    script = voidark/zones/triggered_modifiers/ordnance_triggered_$TIER$
+}
