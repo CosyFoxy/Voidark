@@ -2531,15 +2531,14 @@ zone_voidark_delta_mbrain = {
         TECHNOLOGY = "tech_voidark_delta"
     }
     inline_script = voidark/zones/mbrain/mbrain_consistents
-    inline_script = {
-        script = voidark/zones/mbrain/mbrain_uplinks_stacking
-    }
+    inline_script = voidark/zones/mbrain/mbrain_uplinks_stacking
     # floor(num districts / 8)
     triggered_country_modifier = {
         potential = { always = yes }
         building_giga_matrioshka_brain_uplink_country_max = 1
         multiplier = value:xhk_worldark_mbrain_uplinks
     }
+
 
     swap_type = district_voidark_delta_mbrain
     swap_type_weight = 5

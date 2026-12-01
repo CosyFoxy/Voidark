@@ -82,3 +82,154 @@ voidark_storage_sr_se_display = {
     mult = value:xhk_worldark_storage_levels
     mult = 100
 }
+
+voidark_count_mbrain_uplinks = {
+    base = 0
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_amalgamation
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_anti_deviancy
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_diplomacy
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_entertainment
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_factory
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_foundry
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_hell
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_livestock
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_refinery
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_research
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_robot
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_sanctuary
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_training
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_unity
+        }
+        mode = add
+    }
+    complex_trigger_modifier = {
+        trigger = num_buildings
+        trigger_scope = colony
+        parameters = {
+            type = building_giga_matrioshka_brain_uplink_virtual
+        }
+        mode = add
+    }
+}
+
+voidark_mbrain_delta = {
+    base = 0
+    add = value:xhk_worldark_mbrain_uplinks
+    subtract = value:voidark_count_mbrain_uplinks
+}
+
+voidark_mbrain_delta_per_uplink = {
+    base = 0
+    add = value:voidark_mbrain_delta
+    modifier = {
+        #prevent division by zero
+        check_variable_arithmetic = {
+            which = value:voidark_mbrain_delta
+            value > 0
+        }
+        divide = value:voidark_mbrain_delta
+    }
+}

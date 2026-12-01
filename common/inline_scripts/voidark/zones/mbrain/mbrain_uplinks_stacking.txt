@@ -1,0 +1,533 @@
+@production_mult = 0.5
+@upkeep_mult = 0.25
+@basic_upkeep = 0.5
+@research_upkeep = 0.225
+@rare_upkeep = 0.15
+
+#research
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_research }
+    planet_researchers_produces_mult = @production_mult
+    planet_researchers_upkeep_mult = @upkeep_mult
+    planet_researchers_energy_upkeep_add = @basic_upkeep
+    planet_researchers_exotic_gases_upkeep_add = @rare_upkeep
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_research
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_research
+        is_gestalt = no
+    }
+    job_biologist_add = @[750/3]
+    job_physicist_add = @[750/3]
+    job_engineer_add = @[750/3]
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_research
+        is_gestalt = yes
+    }
+    job_calculator_biologist_add = @[750/3]
+    job_calculator_physicist_add = @[750/3]
+    job_calculator_engineer_add = @[750/3]
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+
+#unity
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_unity }
+    planet_bureaucrats_produces_mult = @production_mult
+    planet_bureaucrats_upkeep_mult = @upkeep_mult
+    planet_bureaucrats_energy_upkeep_add = @basic_upkeep
+    planet_bureaucrats_society_research_upkeep_add = @research_upkeep
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_unity
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_unity
+        owner? = { is_gestalt = no }
+    }
+    job_bureaucrat_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_active_building = building_giga_matrioshka_brain_uplink_unity
+        owner? = { is_gestalt = yes }
+    }
+    job_coordinator_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+
+#sanctuary
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_sanctuary }
+    job_bio_trophy_add = 5000
+    pop_bio_trophy_bonus_workforce_mult = 0.25
+    planet_bio_trophies_energy_upkeep_add = 3
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_unity
+    show_only_custom_tooltip = yes
+}
+
+#entertainment - normal
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_entertainment
+        owner? = {
+            is_gestalt = no
+        }
+    }
+    planet_civilians_unity_produces_add = 0.25
+    planet_civilians_energy_upkeep_add = 0.25
+    planet_entertainers_unity_produces_add = 1
+    planet_entertainers_energy_upkeep_add = 1
+    pop_amenities_usage_mult = -0.2
+    job_entertainer_add = 400
+    job_giga_media_coordinator_add = 400
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_entertainment
+    show_only_custom_tooltip = yes
+}
+
+#entertainment - servitor
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_entertainment
+        owner? = {
+            is_machine_empire = yes
+            is_rogue_servitor_empire = yes
+        }
+    }
+    job_giga_media_coordination_drone_add = 800
+    planet_bio_trophies_society_research_produces_add = 0.25
+    planet_stability_add = 2
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_entertainment
+    show_only_custom_tooltip = yes
+}
+
+#training
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_training }
+    command_limit_add = 50
+    giga_soldier_jobs_bonus_workforce_mult = 0.5
+    planet_soldiers_alloys_upkeep_add = @rare_upkeep
+    planet_soldiers_volatile_motes_upkeep_add = @rare_upkeep
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_training
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_training
+        owner? = { is_gestalt = no }
+    }
+    job_giga_virtual_training_coordinator_add = 400
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_training
+        owner? = { is_gestalt = no }
+        carrier.starbase = {
+            has_starbase_building = xhk_worldark_penal_system
+        }
+    }
+    job_battle_thrall_add = 400
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_training
+        owner? = { is_gestalt = no }
+        NOT = {
+            carrier.starbase = {
+                has_starbase_building = xhk_worldark_penal_system
+            }
+        }
+    }
+    job_soldier_add = 400
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_training
+        owner? = { is_gestalt = yes }
+    }
+    job_warrior_drone_add = 400
+    job_giga_virtual_training_coordination_drone_add = 400
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+
+#diplomacy
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_diplomacy
+        is_gestalt = no
+    }
+    job_giga_virtual_diplomat_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_diplomacy
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_diplomacy
+        is_gestalt = yes
+        is_rogue_servitor_empire = no
+    }
+    job_giga_virtual_diplomat_drone_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_diplomacy
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_diplomacy
+        is_gestalt = yes
+        is_rogue_servitor_empire = yes
+    }
+    job_giga_virtual_diplomat_servitor_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_diplomacy
+    show_only_custom_tooltip = yes
+}
+
+#hell
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_hell }
+    job_giga_virtual_hell_inmate_add = 2000
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_hell
+    show_only_custom_tooltip = yes
+}
+
+#livestock
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_livestock }
+    livestock_jobs_bonus_workforce_mult = 0.5
+    planet_jobs_energy_upkeep_mult = -0.05
+    planet_pops_energy_upkeep_mult = -0.05
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_livestock
+    show_only_custom_tooltip = yes
+}
+
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_livestock }
+    planet_jobs_energy_upkeep_mult = -0.005
+    planet_pops_energy_upkeep_mult = -0.005
+    mult = value:giga_count_jobs|JOB|livestock|JOB2|livestock_lithoid|JOB3|livestock_infernal|
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+
+#amalgamation
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_amalgamation }
+    pop_organic_battery_bonus_workforce_mult = 0.5
+    planet_jobs_energy_upkeep_mult = -0.05
+    planet_pops_energy_upkeep_mult = -0.05
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_amalgamation
+    show_only_custom_tooltip = yes
+}
+
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_amalgamation }
+    planet_jobs_energy_upkeep_mult = -0.005
+    planet_pops_energy_upkeep_mult = -0.005
+    mult = value:giga_count_jobs|JOB|organic_battery|
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = EMPTY_STRING
+    show_only_custom_tooltip = yes
+}
+
+#foundry
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_foundry
+        owner? = { is_gestalt = no }
+    }
+    planet_metallurgists_produces_mult = @production_mult
+    planet_metallurgists_upkeep_mult = @upkeep_mult
+    planet_metallurgists_energy_upkeep_add = @basic_upkeep
+    planet_metallurgists_engineering_research_upkeep_add = @research_upkeep
+    job_foundry_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_foundry
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_foundry
+        owner? = { is_gestalt = yes }
+    }
+    planet_metallurgists_produces_mult = @production_mult
+    planet_metallurgists_upkeep_mult = @upkeep_mult
+    planet_metallurgists_energy_upkeep_add = @basic_upkeep
+    planet_metallurgists_engineering_research_upkeep_add = @research_upkeep
+    job_fabricator_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_foundry
+    show_only_custom_tooltip = yes
+}
+
+#factory
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_factory
+        is_gestalt = no
+    }
+    planet_artisans_produces_mult = @production_mult
+    planet_artisans_upkeep_mult = @upkeep_mult
+    planet_artisans_energy_upkeep_add = @basic_upkeep
+    planet_artisans_physics_research_upkeep_add = @research_upkeep
+    job_artisan_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_factory
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_factory
+        is_gestalt = yes
+    }
+    planet_artisans_produces_mult = @production_mult
+    planet_artisans_upkeep_mult = @upkeep_mult
+    planet_artisans_energy_upkeep_add = @basic_upkeep
+    planet_artisans_physics_research_upkeep_add = @research_upkeep
+    job_artisan_drone_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_factory
+    show_only_custom_tooltip = yes
+}
+
+#refinery
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_refinery
+        owner? = { is_gestalt = no }
+    }
+    planet_chemists_produces_mult = @production_mult
+    planet_chemists_upkeep_mult = @upkeep_mult
+    planet_chemists_energy_upkeep_add = @basic_upkeep
+    planet_chemists_physics_research_upkeep_add = @research_upkeep
+    job_chemist_add = 300
+
+    planet_refiners_produces_mult = @production_mult
+    planet_refiners_upkeep_mult = @upkeep_mult
+    planet_refiners_energy_upkeep_add = @basic_upkeep
+    planet_refiners_society_research_upkeep_add = @research_upkeep
+    job_gas_refiner_add = 300
+
+    planet_translucers_produces_mult = @production_mult
+    planet_translucers_upkeep_mult = @upkeep_mult
+    planet_translucers_energy_upkeep_add = @basic_upkeep
+    planet_translucers_engineering_research_upkeep_add = @research_upkeep
+    job_translucer_add = 300
+
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_factory
+    show_only_custom_tooltip = yes
+}
+
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_refinery
+        owner? = { is_gestalt = yes }
+    }
+    planet_chemists_produces_mult = @production_mult
+    planet_chemists_upkeep_mult = @upkeep_mult
+    planet_chemists_energy_upkeep_add = @basic_upkeep
+    planet_chemists_physics_research_upkeep_add = @research_upkeep
+    job_chemist_drone_add = 300
+
+    planet_refiners_produces_mult = @production_mult
+    planet_refiners_upkeep_mult = @upkeep_mult
+    planet_refiners_energy_upkeep_add = @basic_upkeep
+    planet_refiners_society_research_upkeep_add = @research_upkeep
+    job_gas_refiner_drone_add = 300
+
+    planet_translucers_produces_mult = @production_mult
+    planet_translucers_upkeep_mult = @upkeep_mult
+    planet_translucers_energy_upkeep_add = @basic_upkeep
+    planet_translucers_engineering_research_upkeep_add = @research_upkeep
+    job_translucer_drone_add = 300
+
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_factory
+    show_only_custom_tooltip = yes
+}
+
+
+#anti_deviancy
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_anti_deviancy }
+    enforcer_jobs_bonus_workforce_mult = 0.5
+    planet_jobs_produces_mult = 0.1
+    job_patrol_drone_add = 800
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_anti_deviancy
+    show_only_custom_tooltip = yes
+}
+
+#robot - normal
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_robot
+        owner? = {
+            is_regular_empire = yes
+        }
+    }
+    robotic_worker_pop_bonus_workforce_mult = 0.1
+    robotic_specialist_pop_bonus_workforce_mult = 0.05
+
+    pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+
+    pop_robot_worker_happiness = -0.2
+    pop_robot_specialist_happiness = -0.1
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_robot
+    show_only_custom_tooltip = yes
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_robot
+        owner? = {
+            is_regular_empire = yes
+            has_policy_flag = ai_full_rights
+            has_policy_flag = slavery_allowed
+        }
+    }
+    robotic_slave_pop_bonus_workforce_mult = 0.2
+    pop_category_slave_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_robot_slave_happiness = -0.1
+    multiplier = value:voidark_mbrain_delta_per_uplink
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_robot
+        owner? = {
+            is_regular_empire = yes
+            is_individual_machine = no
+            has_policy_flag = ai_servitude
+        }
+    }
+    robotic_worker_pop_bonus_workforce_mult = 0.1
+    robotic_specialist_pop_bonus_workforce_mult = 0.05
+    pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+    pop_robot_worker_happiness = -0.2
+    pop_robot_specialist_happiness = -0.1
+    multiplier = value:voidark_mbrain_delta_per_uplink
+}
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_robot
+        owner? = {
+            is_regular_empire = yes
+            is_individual_machine = no
+            has_policy_flag = ai_outlawed
+        }
+    }
+    robotic_worker_pop_bonus_workforce_mult = 0.2
+    robotic_specialist_pop_bonus_workforce_mult = 0.1
+    pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+    pop_robot_worker_happiness = -0.4
+    pop_robot_specialist_happiness = -0.3
+    multiplier = value:voidark_mbrain_delta_per_uplink
+}
+
+#robot - gestalt
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_robot
+        owner? = { is_gestalt = yes }
+    }
+    robotic_worker_pop_bonus_workforce_mult = 0.2
+    pop_category_workers_robotic_energy_upkeep_add = @basic_upkeep
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_robot
+    show_only_custom_tooltip = yes
+}
+
+#virtual
+triggered_planet_modifier = {
+    potential = {
+        has_extra_uplink_capacity = yes
+        has_active_building = building_giga_matrioshka_brain_uplink_virtual }
+    giga_virtual_colony_efficiency = 0.3
+    planet_pops_energy_upkeep_mult = 0.5
+    multiplier = value:voidark_mbrain_delta_per_uplink
+    custom_tooltip = current_mbrain_uplink_count_virtual
+    show_only_custom_tooltip = yes
+}

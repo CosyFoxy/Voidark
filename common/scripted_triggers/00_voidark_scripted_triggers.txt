@@ -458,3 +458,38 @@ has_voidark_ordnance_zone = {
         }
     }
 }
+
+has_any_mbrain_uplink = {
+    colony? = {
+        OR = {
+            has_active_building = building_giga_matrioshka_brain_uplink
+            has_active_building = building_giga_matrioshka_brain_uplink_amalgamation
+            has_active_building = building_giga_matrioshka_brain_uplink_anti_deviancy
+            has_active_building = building_giga_matrioshka_brain_uplink_diplomacy
+            has_active_building = building_giga_matrioshka_brain_uplink_entertainment
+            has_active_building = building_giga_matrioshka_brain_uplink_factory
+            has_active_building = building_giga_matrioshka_brain_uplink_foundry
+            has_active_building = building_giga_matrioshka_brain_uplink_hell
+            has_active_building = building_giga_matrioshka_brain_uplink_livestock
+            has_active_building = building_giga_matrioshka_brain_uplink_refinery
+            has_active_building = building_giga_matrioshka_brain_uplink_research
+            has_active_building = building_giga_matrioshka_brain_uplink_robot
+            has_active_building = building_giga_matrioshka_brain_uplink_sanctuary
+            has_active_building = building_giga_matrioshka_brain_uplink_training
+            has_active_building = building_giga_matrioshka_brain_uplink_unity
+            has_active_building = building_giga_matrioshka_brain_uplink_virtual
+        }
+    }
+}
+
+has_extra_uplink_capacity = {
+    colony? = {
+        AND = {
+            has_any_mbrain_uplink = yes
+            check_variable_arithmetic = {
+                which = value:voidark_mbrain_delta_per_uplink
+                value > 0
+            }
+        }
+    }
+}
