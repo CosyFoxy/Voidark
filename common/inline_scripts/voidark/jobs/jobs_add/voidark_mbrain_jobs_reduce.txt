@@ -1,0 +1,18 @@
+triggered_district_planet_modifier = {
+    potential = {
+        exists = owner
+        owner = { is_gestalt = no }
+    }
+    modifier = {
+        job_clerk_add = -25
+    }
+}
+triggered_district_planet_modifier = {
+    potential = {
+        exists = owner
+        owner = { is_gestalt = yes }
+    }
+    modifier = {
+        job_evaluator_add = -25
+    }
+}

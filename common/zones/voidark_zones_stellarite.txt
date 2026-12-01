@@ -199,7 +199,7 @@ zone_voidark_stellarite_infiltration = {
 
 
     inline_script = {
-        script = voidark/zones/infiltration_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/infiltration_triggered_modifiers
         TIER = stellarite
     }
 
@@ -246,7 +246,7 @@ zone_voidark_stellarite_propaganda = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_triggered_modifiers
         TIER = stellarite
     }
 
@@ -285,7 +285,7 @@ zone_voidark_stellarite_infiltration_propaganda = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_infiltration_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_infiltration_triggered_modifiers
         TIER = stellarite
     }
 
@@ -354,7 +354,7 @@ zone_voidark_stellarite_voidforge = {
     }
 
     inline_script = {
-        script = voidark/zones/voidforge_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/voidforge_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1085,7 +1085,7 @@ zone_voidark_stellarite_vivarium = {
     }
 
     inline_script = {
-        script = voidark/zones/vivarium_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/vivarium_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1395,7 +1395,7 @@ zone_voidark_stellarite_museum_machine = {
     }
 
     inline_script = {
-        script = voidark/zones/museum_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_gestalt_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1433,7 +1433,7 @@ zone_voidark_stellarite_museum_hive = {
     }
 
     inline_script = {
-        script = voidark/zones/museum_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_gestalt_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1469,7 +1469,7 @@ zone_voidark_stellarite_museum_servitor = {
     }
 
     inline_script = {
-        script = voidark/zones/museum_servitor_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_servitor_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1638,7 +1638,7 @@ zone_voidark_stellarite_museum = {
     }
     inline_script = voidark/zones/amenity_buildings
     inline_script = {
-        script = voidark/zones/museum_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_triggered_modifiers
         TIER = stellarite
     }
     inline_script = {
@@ -1687,7 +1687,7 @@ zone_voidark_stellarite_museum_dystopian = {
         AMOUNT = 200
     }
     inline_script = {
-        script = voidark/zones/museum_dystopian_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_dystopian_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1785,7 +1785,7 @@ zone_voidark_stellarite_infiltration_gestalt = {
     }
 
     inline_script = {
-        script = voidark/zones/infiltration_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/infiltration_gestalt_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1838,7 +1838,7 @@ zone_voidark_stellarite_propaganda_gestalt = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_gestalt_triggered_modifiers
         TIER = stellarite
     }
 
@@ -1880,7 +1880,7 @@ zone_voidark_stellarite_infiltration_propaganda_gestalt = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_infiltration_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_infiltration_gestalt_triggered_modifiers
         TIER = stellarite
     }
 
@@ -2116,7 +2116,7 @@ zone_voidark_stellarite_sentient_metal = {
     }
 
     inline_script = {
-        script = voidark/zones/sentient_metal_triggered_modifiers_stellarite
+        script = voidark/zones/triggered_modifiers/sentient_metal_triggered_modifiers_stellarite
         TIER = stellarite
     }
 
@@ -2140,7 +2140,7 @@ zone_voidark_stellarite_sentient_metal_hull = {
         TECHNOLOGY = "tech_voidark_stellarite"
     }
     inline_script = {
-        script = voidark/zones/sentient_metal_hull_triggered_modifiers_stellarite
+        script = voidark/zones/triggered_modifiers/sentient_metal_hull_triggered_modifiers_stellarite
         TIER = stellarite
     }
 
@@ -2174,7 +2174,7 @@ zone_voidark_stellarite_ordinance_naval = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = stellarite
         TYPE = naval
     }
@@ -2215,7 +2215,7 @@ zone_voidark_stellarite_ordinance_missile = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = stellarite
         TYPE = missile
     }
@@ -2256,7 +2256,7 @@ zone_voidark_stellarite_ordinance_kinetic = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = stellarite
         TYPE = kinetic
     }
@@ -2298,7 +2298,7 @@ zone_voidark_stellarite_ordinance_energy = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = stellarite
         TYPE = energy
     }
@@ -2339,7 +2339,7 @@ zone_voidark_stellarite_ordinance_strike_craft = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = stellarite
         TYPE = strike_craft
     }
@@ -2388,7 +2388,7 @@ zone_voidark_stellarite_ordinance_full_batteries = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = stellarite
         TYPE = full_batteries
     }
