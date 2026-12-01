@@ -287,4 +287,20 @@ spriteTypes = {
         name = GFX_district_voidark_stellarite_museum_bg
         textureFile = gfx/interface/planetview/district_backgrounds/district_voidark_stellarite_museum_bg.dds
     }
+    corneredTileSpriteType = {
+        name = GFX_district_voidark_delta_mbrain_bg
+        textureFile = gfx/interface/planetview/district_backgrounds/district_voidark_delta_mbrain_bg.dds
+    }
+    corneredTileSpriteType = {
+        name = GFX_district_voidark_alpha_mbrain_bg
+        textureFile = gfx/interface/planetview/district_backgrounds/district_voidark_alpha_mbrain_bg.dds
+    }
+    corneredTileSpriteType = {
+        name = GFX_district_voidark_phanon_mbrain_bg
+        textureFile = gfx/interface/planetview/district_backgrounds/district_voidark_phanon_mbrain_bg.dds
+    }
+    corneredTileSpriteType = {
+        name = GFX_district_voidark_stellarite_mbrain_bg
+        textureFile = gfx/interface/planetview/district_backgrounds/district_voidark_stellarite_mbrain_bg.dds
+    }
 }

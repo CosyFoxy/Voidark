@@ -625,4 +625,20 @@ spriteTypes = {
         name = GFX_district_specialization_voidark_stellarite_museum
         textureFile = gfx/interface/icons/districts/district_specialization_icons/district_specialization_voidark_stellarite_museum.dds
     }
+    spriteType = {
+        name = GFX_district_specialization_voidark_delta_mbrain
+        textureFile = gfx/interface/icons/districts/district_specialization_icons/district_specialization_voidark_delta_mbrain.dds
+    }
+    spriteType = {
+        name = GFX_district_specialization_voidark_alpha_mbrain
+        textureFile = gfx/interface/icons/districts/district_specialization_icons/district_specialization_voidark_alpha_mbrain.dds
+    }
+    spriteType = {
+        name = GFX_district_specialization_voidark_phanon_mbrain
+        textureFile = gfx/interface/icons/districts/district_specialization_icons/district_specialization_voidark_phanon_mbrain.dds
+    }
+    spriteType = {
+        name = GFX_district_specialization_voidark_stellarite_mbrain
+        textureFile = gfx/interface/icons/districts/district_specialization_icons/district_specialization_voidark_stellarite_mbrain.dds
+    }
 }
