@@ -704,6 +704,22 @@ district_voidark_phanon_utilbay = {
     }
 }
 
+# MBRAIN
+
+district_voidark_phanon_mbrain = {
+    inline_script = {
+        script = voidark/districts/parts/base_swap_districts
+        GRIDBOX = district_arcology_research
+        BACKGROUND = district_voidark_phanon_mbrain
+        OVERLAY_ICON = GFX_xhk_worldark_mbrain_spec
+    }
+    inline_script = {
+        script = voidark/districts/flavor/voidark_single_flavor
+        TIER = phanon
+        TYPE = mbrain
+    }
+}
+
 #############################################
 # Civic & Origin Compat
 #############################################
