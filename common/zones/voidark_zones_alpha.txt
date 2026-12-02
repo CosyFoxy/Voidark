@@ -2533,16 +2533,16 @@ zone_voidark_alpha_deep_sleep = {
     icon = GFX_district_specialization_voidark_alpha_deep_sleep
     inline_script = {
         script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 0
+        NUM_BUILDINGS = 1
         ZONE_BUILDINGS_TYPE = fixed
         UNLOCK = ""
         TIER = alpha
         POTENTIAL = "owner? = { is_deep_sleep_country = yes }"
         TECHNOLOGY = "tech_voidark_alpha"
     }
-
-    triggered_district_planet_modifier = {
-        job_ark_deep_sleep_add = 200
+    inline_script = voidark/zones/parts/pop_growth_buildings
+    inline_script = {
+        script = voidark/zones/deepsleep_per_level_zone
     }
     swap_type = district_voidark_alpha_deep_sleep
     swap_type_weight = 5

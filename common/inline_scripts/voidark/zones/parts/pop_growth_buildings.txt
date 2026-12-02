@@ -1,0 +1,45 @@
+included_buildings = {
+    building_medical_1
+    building_medical_2
+    building_medical_3
+    building_fe_clinic_1
+    building_fe_clinic_2
+    building_acot_dm_hospital
+    building_acot_ae_hospital
+    building_phanon_hospital
+    building_stellarite_hospital
+
+    building_clone_vats
+    building_clone_army_clone_vat
+    building_acot_dm_clone_vats
+    building_acot_ae_clone_vats
+    building_phanon_clone_vats
+    building_stellarite_clone_vats
+
+    building_robot_assembly_plant
+    building_robot_assembly_complex
+    building_fe_assembly_1
+    building_fe_assembly_2
+    building_acot_dm_super_assembly
+    building_acot_ae_super_assembly
+    building_phanon_super_assembly
+    building_stellarite_super_assembly
+
+    building_machine_assembly_plant
+    building_machine_assembly_complex
+    building_acot_dm_super_assembly_machine
+    building_acot_ae_super_assembly_machine
+    building_phanon_super_assembly_machine
+    building_stellarite_super_assembly_machine
+
+    building_spawning_pool
+    building_acot_dm_hive_pool
+    building_acot_ae_hive_pool
+    building_phanon_hive_pool
+    building_stellarite_hive_pool
+
+    building_offspring_nest
+    building_necrophage_elevation_chamber
+    building_necrophage_house_of_apotheosis
+    building_posthumous_employment_center
+}

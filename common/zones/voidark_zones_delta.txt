@@ -2555,14 +2555,14 @@ zone_voidark_delta_deep_sleep = {
     icon = GFX_district_specialization_voidark_delta_deep_sleep
     inline_script = {
         script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 0
+        NUM_BUILDINGS = 1
         ZONE_BUILDINGS_TYPE = fixed
         UNLOCK = ""
         TIER = delta
         POTENTIAL = "owner? = { is_deep_sleep_country = yes }"
         TECHNOLOGY = "tech_voidark_delta"
     }
-
+    inline_script = voidark/zones/parts/pop_growth_buildings
     inline_script = {
         script = voidark/zones/deepsleep_per_level_zone
     }
