@@ -16,3 +16,4 @@
 ################################################################################
 @has_planetary_diversity_unique_worlds = 0
 @has_ancient_empire = 0
+@has_sots_mod = 0

@@ -1,0 +1,7 @@
+#THIS WILL BE TOGGLED ON ONLY WITH SOTS INSTALLED
+inline_script = {
+    script = generic_parts/giga_toggled_code
+    toggle = @has_sots_mod
+    code = "on_tech_increased = { events = { voidark_theta.1 } }"
+}
+
