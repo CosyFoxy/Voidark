@@ -16,7 +16,7 @@
  current_mbrain_uplink_count_sanctuary:0 "Current ['building:building_giga_matrioshka_brain_uplink_sanctuary'] output: §G+[voidark_GetMbrainDelta]%§!"
 
  sm_voidark_mbrain_stacking:0 "Matrioshka Core: Hawking Cooling Aggregates"
- sm_voidark_mbrain_stacking_desc:0 "Through the forbidden secrets we have acquired, we were able to transfer the excess heat of the computational cores of our $district_xhk_worldark_mbrain_plural$ into energy to stabilize a shrinking black hole. This process effectively allows us to super-cool these computational units. This allows us to make use of the excess capacities our §H$district_xhk_worldark_mbrain_plural$§! provide."
+ sm_voidark_mbrain_stacking_desc:0 "Through the forbidden secrets we have acquired, we were able to transfer the excess heat of the computational cores of our $district_xhk_worldark_mbrain_plural$ into energy to stabilize a shrinking black hole. This process effectively allows us to super-cool these computational units. This allows us to make use of the excess capacities our §H$district_xhk_worldark_mbrain_plural$§! provide.\n"
 
  stacking_uplinks:0 "Stacking Uplinks"
  voidark_mbrain_uplink_research:0 "$stacking_uplinks$: Research"
