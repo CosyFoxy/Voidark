@@ -10,9 +10,9 @@ voidark_mbrain_stacking = {
 
     potential = {
         xhk_is_worldark_starbase = yes
-        owner? = {
-            has_technology = tech_voidark_mbrain_stacking
-        }
+        # owner? = {
+        #     has_technology = tech_voidark_mbrain_stacking
+        # }
     }
     possible = { xhk_is_worldark_starbase = yes }
     fits_on_slots = { spinal_mount_7 }
