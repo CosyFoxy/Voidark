@@ -5,8 +5,8 @@ included_building_sets = {
 }
 
 planet_modifier = {
-    planet_cultivators_acot_sr_stellarite_upkeep_add = @[0.5*$TIER$_mult]
-    planet_cultivators_giga_sr_sentient_metal_produces_add = @[-2*$TIER$_mult]
+    planet_cultivators_acot_sr_stellarite_upkeep_add = @[0.5]
+    planet_cultivators_giga_sr_sentient_metal_produces_add = @[1*$TIER$_mult]
     ship_hull_from_cultivators = @giga_cultivator_hull_mult
 }
 

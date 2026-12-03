@@ -19,5 +19,5 @@ included_buildings = {
     building_giga_matrioshka_brain_uplink_virtual
 }
 triggered_district_planet_modifier = {
-    planet_housing_add = -400
+    planet_housing_add = -200
 }
