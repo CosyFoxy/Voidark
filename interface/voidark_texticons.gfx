@@ -23,4 +23,8 @@ spriteTypes = {
         name = GFX_text_dark_matter
         textureFile = "gfx/interface/icons/resources/sr_dark_matter.dds"
     }
+    spriteType = {
+        name = GFX_text_theta_energy
+        textureFile = "gfx/interface/icons/resources/sm_sr_perfect_runic_energy.dds"
+    }
 }

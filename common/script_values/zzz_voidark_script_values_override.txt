@@ -369,3 +369,29 @@ xhk_worldark_storage_nomad_reserves_display = {
         mult = @[xhk_worldark_storage_nomad_reserves+2000]
     }
 }
+
+
+#### MBRAIN
+# planet scope
+# always at least one district's worth (zone only exists with 1+ districts, tooltip shows 1 min)
+xhk_worldark_mbrain_levels = {
+    base = 0
+    add = value:count_districts|TYPE|xhk_worldark_mbrain|
+    modifier = {
+        has_zone = { zone = zone_voidark_delta_mbrain }
+        mult = 2
+    }
+    modifier = {
+        has_zone = { zone = zone_voidark_alpha_mbrain }
+        mult = 3
+    }
+    modifier = {
+        has_zone = { zone = zone_voidark_phanon_mbrain }
+        mult = 4
+    }
+    modifier = {
+        has_zone = { zone = zone_voidark_stellarite_mbrain }
+        mult = 5
+    }
+    min = 1
+}

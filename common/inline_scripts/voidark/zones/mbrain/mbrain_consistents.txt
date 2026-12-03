@@ -1,0 +1,23 @@
+inline_script = voidark/jobs/jobs_add/voidark_mbrain_jobs_reduce
+included_building_sets = { giga_mbrain }
+included_buildings = {
+    building_giga_matrioshka_brain_uplink
+    building_giga_matrioshka_brain_uplink_amalgamation
+    building_giga_matrioshka_brain_uplink_anti_deviancy
+    building_giga_matrioshka_brain_uplink_diplomacy
+    building_giga_matrioshka_brain_uplink_entertainment
+    building_giga_matrioshka_brain_uplink_factory
+    building_giga_matrioshka_brain_uplink_foundry
+    building_giga_matrioshka_brain_uplink_hell
+    building_giga_matrioshka_brain_uplink_livestock
+    building_giga_matrioshka_brain_uplink_refinery
+    building_giga_matrioshka_brain_uplink_research
+    building_giga_matrioshka_brain_uplink_robot
+    building_giga_matrioshka_brain_uplink_sanctuary
+    building_giga_matrioshka_brain_uplink_training
+    building_giga_matrioshka_brain_uplink_unity
+    building_giga_matrioshka_brain_uplink_virtual
+}
+triggered_district_planet_modifier = {
+    planet_housing_add = -200
+}

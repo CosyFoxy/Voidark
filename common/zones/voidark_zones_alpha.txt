@@ -198,7 +198,7 @@ zone_voidark_alpha_infiltration = {
 
 
     inline_script = {
-        script = voidark/zones/infiltration_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/infiltration_triggered_modifiers
         TIER = alpha
     }
 
@@ -245,7 +245,7 @@ zone_voidark_alpha_propaganda = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_triggered_modifiers
         TIER = alpha
     }
 
@@ -284,7 +284,7 @@ zone_voidark_alpha_infiltration_propaganda = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_infiltration_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_infiltration_triggered_modifiers
         TIER = alpha
     }
 
@@ -352,7 +352,7 @@ zone_voidark_alpha_voidforge = {
     }
 
     inline_script = {
-        script = voidark/zones/voidforge_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/voidforge_triggered_modifiers
         TIER = alpha
     }
 
@@ -1085,7 +1085,7 @@ zone_voidark_alpha_vivarium = {
     }
 
     inline_script = {
-        script = voidark/zones/vivarium_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/vivarium_triggered_modifiers
         TIER = alpha
     }
 
@@ -1390,7 +1390,7 @@ zone_voidark_alpha_museum_machine = {
     }
 
     inline_script = {
-        script = voidark/zones/museum_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_gestalt_triggered_modifiers
         TIER = alpha
     }
 
@@ -1428,7 +1428,7 @@ zone_voidark_alpha_museum_hive = {
     }
 
     inline_script = {
-        script = voidark/zones/museum_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_gestalt_triggered_modifiers
         TIER = alpha
     }
 
@@ -1464,7 +1464,7 @@ zone_voidark_alpha_museum_servitor = {
     }
 
     inline_script = {
-        script = voidark/zones/museum_servitor_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_servitor_triggered_modifiers
         TIER = alpha
     }
 
@@ -1634,7 +1634,7 @@ zone_voidark_alpha_museum = {
     }
     inline_script = voidark/zones/amenity_buildings
     inline_script = {
-        script = voidark/zones/museum_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_triggered_modifiers
         TIER = alpha
     }
     inline_script = {
@@ -1683,7 +1683,7 @@ zone_voidark_alpha_museum_dystopian = {
         AMOUNT = 400
     }
     inline_script = {
-        script = voidark/zones/museum_dystopian_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/museum_dystopian_triggered_modifiers
         TIER = alpha
     }
 
@@ -1780,7 +1780,7 @@ zone_voidark_alpha_infiltration_gestalt = {
     }
 
     inline_script = {
-        script = voidark/zones/infiltration_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/infiltration_gestalt_triggered_modifiers
         TIER = alpha
     }
 
@@ -1833,7 +1833,7 @@ zone_voidark_alpha_propaganda_gestalt = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_gestalt_triggered_modifiers
         TIER = alpha
     }
 
@@ -1875,7 +1875,7 @@ zone_voidark_alpha_infiltration_propaganda_gestalt = {
     }
 
     inline_script = {
-        script = voidark/zones/propaganda_infiltration_gestalt_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/propaganda_infiltration_gestalt_triggered_modifiers
         TIER = alpha
     }
 
@@ -2094,7 +2094,7 @@ zone_voidark_alpha_sentient_metal = {
     }
 
     inline_script = {
-        script = voidark/zones/sentient_metal_triggered_modifiers_delta_alpha
+        script = voidark/zones/triggered_modifiers/sentient_metal_triggered_modifiers_delta_alpha
         TIER = alpha
     }
 
@@ -2118,7 +2118,7 @@ zone_voidark_alpha_sentient_metal_hull = {
         TECHNOLOGY = "tech_voidark_alpha"
     }
     inline_script = {
-        script = voidark/zones/sentient_metal_hull_triggered_modifiers_delta_alpha
+        script = voidark/zones/triggered_modifiers/sentient_metal_hull_triggered_modifiers_delta_alpha
         TIER = alpha
     }
 
@@ -2154,7 +2154,7 @@ zone_voidark_alpha_ordinance_naval = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = alpha
         TYPE = naval
     }
@@ -2194,7 +2194,7 @@ zone_voidark_alpha_ordinance_missile = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = alpha
         TYPE = missile
     }
@@ -2234,7 +2234,7 @@ zone_voidark_alpha_ordinance_kinetic = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = alpha
         TYPE = kinetic
     }
@@ -2275,7 +2275,7 @@ zone_voidark_alpha_ordinance_energy = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = alpha
         TYPE = energy
     }
@@ -2315,7 +2315,7 @@ zone_voidark_alpha_ordinance_strike_craft = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = alpha
         TYPE = strike_craft
     }
@@ -2364,7 +2364,7 @@ zone_voidark_alpha_ordinance_full_batteries = {
     }
 
     inline_script = {
-        script = voidark/zones/ordnance_triggered_modifiers
+        script = voidark/zones/triggered_modifiers/ordnance_triggered_modifiers
         TIER = alpha
         TYPE = full_batteries
     }
@@ -2389,7 +2389,7 @@ zone_voidark_alpha_ordinance_full_batteries = {
 }
 
 ###############################################################################################################
-# UTIL
+# UTIL & MEGAS
 ###############################################################################################################
 
 zone_voidark_alpha_storage = {
@@ -2452,31 +2452,27 @@ zone_voidark_alpha_storage = {
 zone_voidark_alpha_utilbay = {
     icon = GFX_district_specialization_voidark_alpha_utilbay
     inline_script = {
-        script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 3
-        ZONE_BUILDINGS_TYPE = small
+        script = voidark/zones/parts/utility_zone
+        NUM_BUILDINGS = 6
         UNLOCK = ""
         TIER = alpha
-
         POTENTIAL = ""
         TECHNOLOGY = "tech_voidark_alpha"
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_workerman
         GESTALT_JOB = acot_workerdrone
-        AMOUNT = 50
+        AMOUNT = 8
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_specialman
         GESTALT_JOB = acot_specialdrone
-        AMOUNT = 50
+        AMOUNT = 8
     }
-
-
 
     included_buildings = { all }
     excluded_building_sets = {
@@ -2493,6 +2489,38 @@ zone_voidark_alpha_utilbay = {
     ai_priority = 15
 }
 
+zone_voidark_alpha_mbrain = {
+    icon = GFX_district_specialization_voidark_alpha_mbrain
+    inline_script = {
+        script = voidark/zones/parts/basics_zones
+        NUM_BUILDINGS = 3
+        ZONE_BUILDINGS_TYPE = small
+        UNLOCK = ""
+        TIER = alpha
+
+        POTENTIAL = "
+			owner? = {
+			    has_technology = giga_tech_nomad_matrioshka_brain
+			}"
+        TECHNOLOGY = "tech_voidark_alpha"
+    }
+    inline_script = voidark/zones/mbrain/mbrain_consistents
+
+    # floor(num districts / 8)
+    triggered_country_modifier = {
+        potential = { always = yes }
+        building_giga_matrioshka_brain_uplink_country_max = 1
+        multiplier = value:xhk_worldark_mbrain_uplinks
+    }
+
+    swap_type = district_voidark_alpha_mbrain
+    swap_type_weight = 5
+
+    zone_sets = { xhk_worldark_mbrain }
+    ai_weight_coefficient = 0.5
+    ai_priority = 15
+}
+
 #############################################
 # Civic & Origin Compat
 #############################################
@@ -2501,16 +2529,16 @@ zone_voidark_alpha_deep_sleep = {
     icon = GFX_district_specialization_voidark_alpha_deep_sleep
     inline_script = {
         script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 0
+        NUM_BUILDINGS = 1
         ZONE_BUILDINGS_TYPE = fixed
         UNLOCK = ""
         TIER = alpha
         POTENTIAL = "owner? = { is_deep_sleep_country = yes }"
         TECHNOLOGY = "tech_voidark_alpha"
     }
-
-    triggered_district_planet_modifier = {
-        job_ark_deep_sleep_add = 200
+    inline_script = voidark/zones/parts/pop_growth_buildings
+    inline_script = {
+        script = voidark/zones/deepsleep_per_level_zone
     }
     swap_type = district_voidark_alpha_deep_sleep
     swap_type_weight = 5

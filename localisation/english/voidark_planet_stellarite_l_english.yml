@@ -178,6 +178,9 @@
 
  zone_voidark_stellarite_sentient_metal_hull:0 "§H$concept_stellarite_tier$ $zone_xhk_worldark_sentientmetal_hull$§!"
  zone_voidark_stellarite_sentient_metal_hull_desc:0 "$zone_xhk_worldark_sentientmetal_hull_desc$"
+
+ zone_voidark_stellarite_mbrain:0 "§H$concept_stellarite_tier$ $zone_xhk_worldark_mbrain$§!"
+ zone_voidark_stellarite_mbrain_desc:0 "$zone_xhk_worldark_mbrain_desc$"
  
  #DISTRICTS ------------------------------------------------------------------
  district_voidark_stellarite_city:0 "§H$concept_stellarite_tier$ $district_xhk_worldark_city$§!"
@@ -439,3 +442,8 @@
  district_voidark_stellarite_museum_dystopian_desc:0 "$district_xhk_worldark_amenities_museum_dystopian_desc$"
  district_voidark_stellarite_museum_dystopian_plural:0 "§H$concept_stellarite_tier$ $district_xhk_worldark_amenities_museum_dystopian_plural$§!"
  flavor_district_voidark_stellarite_museum_dystopian:0 "§YRemembrance Center§!"
+
+ district_voidark_stellarite_mbrain:0 "§H$concept_stellarite_tier$ $district_xhk_worldark_mbrain$§!"
+ district_voidark_stellarite_mbrain_desc:0 "$district_xhk_worldark_mbrain_desc$"
+ district_voidark_stellarite_mbrain_plural:0 "§H$concept_stellarite_tier$ $district_xhk_worldark_mbrain_plural$§!"
+ flavor_district_voidark_stellarite_mbrain:0 "§YNeural Hypernetwork§!"
