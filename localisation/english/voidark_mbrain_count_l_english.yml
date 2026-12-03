@@ -15,8 +15,8 @@
  current_mbrain_uplink_count_refinery:0 "Current ['building:building_giga_matrioshka_brain_uplink_refinery'] output: §G+[voidark_GetMbrainDelta]%§!"
  current_mbrain_uplink_count_sanctuary:0 "Current ['building:building_giga_matrioshka_brain_uplink_sanctuary'] output: §G+[voidark_GetMbrainDelta]%§!"
 
- sm_voidark_mbrain_stacking:0 "Matrioshka Core Overclock"
- sm_voidark_mbrain_stacking_desc:0 "Through the forbidden secrets we have acquired, we were able to make use of the excess capacities our §H$district_xhk_worldark_mbrain_plural$§! provide."
+ sm_voidark_mbrain_stacking:0 "Matrioshka Core: Hawking Cooling Aggregates"
+ sm_voidark_mbrain_stacking_desc:0 "Through the forbidden secrets we have acquired, we were able to transfer the excess heat of the computational cores of our $district_xhk_worldark_mbrain_plural$ into energy to stabilize a shrinking black hole. This process effectively allows us to super-cool these computational units. This allows us to make use of the excess capacities our §H$district_xhk_worldark_mbrain_plural$§! provide."
 
  stacking_uplinks:0 "Stacking Uplinks"
  voidark_mbrain_uplink_research:0 "$stacking_uplinks$: Research"
@@ -55,6 +55,6 @@
  voidark_mbrain_uplink_robot_gestalt:0 "$stacking_uplinks$: Robot Gestalt"
  voidark_mbrain_uplink_virtual:0 "$stacking_uplinks$: Virtual"
 
- voidark_mbrain_core_spinal_hint:0 "$NEW_LINE$£alert_in_breach£ §HOnly provides benefits with positive Uplink surplus!§!"
+ voidark_mbrain_core_spinal_hint:0 "$NEW_LINE$£community_in_breach£ §HOnly provides benefits with Uplink capacity surplus!§! £community_in_breach£"
  voidark_mbrain_core_spinal_tt:0 "$NEW_LINE$£anomaly£ Provides stacking benefits for §K$giga_mbrain_uplink$s§! based on uplinks and capacity available.$NEW_LINE$Current surplus capacity: §H[voidark_GetMbrain_surplus]§!"
 

@@ -8,13 +8,27 @@ voidark_mbrain_stacking = {
         base = 1
     }
 
-    potential = { xhk_is_worldark_starbase = yes }
+    potential = {
+        xhk_is_worldark_starbase = yes
+        owner? = {
+            has_technology = tech_voidark_mbrain_stacking
+        }
+    }
     possible = { xhk_is_worldark_starbase = yes }
     fits_on_slots = { spinal_mount_7 }
     resources = {
         category = starbase_arkship_upgrades
         cost = {
-            alloys = 1
+            alloys = @[arkship_cost_alloys_5000 * 6]
+            energy = @[arkship_stellar_ignition_energy_cost*7]
+            unity = @[arkship_cost_unity_500 * 3]
+            influence = 200
+        }
+        upkeep = {
+            energy = 200
+            exotic_gases = 20
+            volatile_motes = 20
+            rare_crystals = 20
         }
     }
 
