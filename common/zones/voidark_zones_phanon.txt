@@ -2474,31 +2474,27 @@ zone_voidark_phanon_storage = {
 zone_voidark_phanon_utilbay = {
     icon = GFX_district_specialization_voidark_phanon_utilbay
     inline_script = {
-        script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 3
-        ZONE_BUILDINGS_TYPE = small
+        script = voidark/zones/parts/utility_zone
+        NUM_BUILDINGS = 6
         UNLOCK = ""
         TIER = phanon
-        
         POTENTIAL = ""
         TECHNOLOGY = "tech_voidark_phanon"
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_workerman
         GESTALT_JOB = acot_workerdrone
-        AMOUNT = 75
+        AMOUNT = 12
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_specialman
         GESTALT_JOB = acot_specialdrone
-        AMOUNT = 75
+        AMOUNT = 12
     }
-
-
 
     included_buildings = { all }
     excluded_building_sets = {

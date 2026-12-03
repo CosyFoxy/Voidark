@@ -2478,31 +2478,27 @@ zone_voidark_stellarite_storage = {
 zone_voidark_stellarite_utilbay = {
     icon = GFX_district_specialization_voidark_stellarite_utilbay
     inline_script = {
-        script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 3
-        ZONE_BUILDINGS_TYPE = small
+        script = voidark/zones/parts/utility_zone
+        NUM_BUILDINGS = 6
         UNLOCK = ""
         TIER = stellarite
-
         POTENTIAL = ""
         TECHNOLOGY = "tech_voidark_stellarite"
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_workerman
         GESTALT_JOB = acot_workerdrone
-        AMOUNT = 100
+        AMOUNT = 16
     }
 
     inline_script = {
         script = voidark/jobs/jobs_add/voidark_jobs_add
         JOB = acot_specialman
         GESTALT_JOB = acot_specialdrone
-        AMOUNT = 100
+        AMOUNT = 16
     }
-
-
 
     included_buildings = { all }
     excluded_building_sets = {
