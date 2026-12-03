@@ -2474,28 +2474,26 @@ zone_voidark_delta_storage = {
 zone_voidark_delta_utilbay = {
     icon = GFX_district_specialization_voidark_delta_utilbay
     inline_script = {
-        script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 3
-        ZONE_BUILDINGS_TYPE = small
+        script = voidark/zones/parts/utility_zone
+        NUM_BUILDINGS = 6
         UNLOCK = ""
         TIER = delta
-        
         POTENTIAL = ""
         TECHNOLOGY = "tech_voidark_delta"
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_workerman
         GESTALT_JOB = acot_workerdrone
-        AMOUNT = 25
+        AMOUNT = 4
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_specialman
         GESTALT_JOB = acot_specialdrone
-        AMOUNT = 25
+        AMOUNT = 4
     }
 
 
@@ -2556,14 +2554,14 @@ zone_voidark_delta_deep_sleep = {
     icon = GFX_district_specialization_voidark_delta_deep_sleep
     inline_script = {
         script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 0
+        NUM_BUILDINGS = 1
         ZONE_BUILDINGS_TYPE = fixed
         UNLOCK = ""
         TIER = delta
         POTENTIAL = "owner? = { is_deep_sleep_country = yes }"
         TECHNOLOGY = "tech_voidark_delta"
     }
-
+    inline_script = voidark/zones/parts/pop_growth_buildings
     inline_script = {
         script = voidark/zones/deepsleep_per_level_zone
     }

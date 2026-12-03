@@ -19,4 +19,8 @@ has_starbase_module = xhk_worldark_corespinal_nanite
 has_starbase_module = xhk_worldark_corespinal_virtual
 has_starbase_module = xhk_worldark_corespinal_blackhole
 has_starbase_module = xhk_worldark_corespinal_antisystem
+has_starbase_module = xhk_worldark_corespinal_psionic
+has_starbase_module = xhk_worldark_corespinal_psionic_nodlc
+
+#VOIDARK
 has_starbase_module = voidark_corespinal_phanon_great_wall_cannon

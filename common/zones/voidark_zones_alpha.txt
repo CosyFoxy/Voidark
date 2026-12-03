@@ -2452,31 +2452,27 @@ zone_voidark_alpha_storage = {
 zone_voidark_alpha_utilbay = {
     icon = GFX_district_specialization_voidark_alpha_utilbay
     inline_script = {
-        script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 3
-        ZONE_BUILDINGS_TYPE = small
+        script = voidark/zones/parts/utility_zone
+        NUM_BUILDINGS = 6
         UNLOCK = ""
         TIER = alpha
-
         POTENTIAL = ""
         TECHNOLOGY = "tech_voidark_alpha"
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_workerman
         GESTALT_JOB = acot_workerdrone
-        AMOUNT = 50
+        AMOUNT = 8
     }
 
     inline_script = {
-        script = voidark/jobs/jobs_add/voidark_jobs_add
+        script = voidark/jobs/jobs_add/voidark_single_jobs_add
         JOB = acot_specialman
         GESTALT_JOB = acot_specialdrone
-        AMOUNT = 50
+        AMOUNT = 8
     }
-
-
 
     included_buildings = { all }
     excluded_building_sets = {
@@ -2533,16 +2529,16 @@ zone_voidark_alpha_deep_sleep = {
     icon = GFX_district_specialization_voidark_alpha_deep_sleep
     inline_script = {
         script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 0
+        NUM_BUILDINGS = 1
         ZONE_BUILDINGS_TYPE = fixed
         UNLOCK = ""
         TIER = alpha
         POTENTIAL = "owner? = { is_deep_sleep_country = yes }"
         TECHNOLOGY = "tech_voidark_alpha"
     }
-
-    triggered_district_planet_modifier = {
-        job_ark_deep_sleep_add = 200
+    inline_script = voidark/zones/parts/pop_growth_buildings
+    inline_script = {
+        script = voidark/zones/deepsleep_per_level_zone
     }
     swap_type = district_voidark_alpha_deep_sleep
     swap_type_weight = 5

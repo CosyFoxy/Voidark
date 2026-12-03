@@ -1,0 +1,21 @@
+#THIS WILL BE TOGGLED ON ONLY WITH SOTS INSTALLED
+inline_script = {
+    script = generic_parts/giga_toggled_code
+    toggle = @has_sots_mod
+    code = "
+d_voidark_theta_compat_deposit = {
+    icon = d_psionic_region
+    is_for_colonizable = yes
+    category = deposit_cat_rare
+    triggered_planet_modifier = {
+        potential = {
+            owner? = { has_country_flag = has_discovered_theta_runic_reactor }
+        }
+        planet_giga_dark_matter_weavers_sm_sr_perfect_runic_energy_produces_add = 0.1
+    }
+    drop_weight = {
+        weight = 0
+    }
+}
+    "
+}
