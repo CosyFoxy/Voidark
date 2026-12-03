@@ -2529,7 +2529,6 @@ zone_voidark_delta_mbrain = {
         TECHNOLOGY = "tech_voidark_delta"
     }
     inline_script = voidark/zones/mbrain/mbrain_consistents
-    inline_script = voidark/zones/mbrain/mbrain_uplinks_stacking
     # floor(num districts / 8)
     triggered_country_modifier = {
         potential = { always = yes }

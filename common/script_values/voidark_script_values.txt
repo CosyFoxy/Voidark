@@ -87,7 +87,7 @@ voidark_count_mbrain_uplinks = {
     base = 0
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink
         }
@@ -95,7 +95,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_amalgamation
         }
@@ -103,7 +103,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_anti_deviancy
         }
@@ -111,7 +111,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_diplomacy
         }
@@ -119,7 +119,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_entertainment
         }
@@ -127,7 +127,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_factory
         }
@@ -135,7 +135,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_foundry
         }
@@ -143,7 +143,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_hell
         }
@@ -151,7 +151,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_livestock
         }
@@ -159,7 +159,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_refinery
         }
@@ -167,7 +167,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_research
         }
@@ -175,7 +175,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_robot
         }
@@ -183,7 +183,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_sanctuary
         }
@@ -191,7 +191,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_training
         }
@@ -199,7 +199,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_unity
         }
@@ -207,7 +207,7 @@ voidark_count_mbrain_uplinks = {
     }
     complex_trigger_modifier = {
         trigger = num_buildings
-        trigger_scope = colony
+        trigger_scope = owner.capital_scope
         parameters = {
             type = building_giga_matrioshka_brain_uplink_virtual
         }
@@ -230,6 +230,20 @@ voidark_mbrain_delta_per_uplink = {
             which = value:voidark_mbrain_delta
             value > 0
         }
-        divide = value:voidark_mbrain_delta
+        divide = value:voidark_count_mbrain_uplinks
     }
+}
+
+voidark_mbrain_delta_per_uplink_display = {
+    base = 0
+    add = value:voidark_mbrain_delta
+    modifier = {
+        #prevent division by zero
+        check_variable_arithmetic = {
+            which = value:voidark_mbrain_delta
+            value > 0
+        }
+        divide = value:voidark_count_mbrain_uplinks
+    }
+    multiply = 100
 }

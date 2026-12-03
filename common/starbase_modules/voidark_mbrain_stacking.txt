@@ -1,0 +1,38 @@
+voidark_mbrain_stacking = {
+    icon = GFX_xhk_worldark_corespinal_blackhole_mount
+    section = XHK_ARKSHIP_CORESPINAL_BLACKHOLE_SECTION
+    construction_days = 1
+    starbase_type = arkship
+    category = sm_corespinal_cat
+    starbase_limit = {
+        base = 1
+    }
+
+    potential = { xhk_is_worldark_starbase = yes }
+    possible = { xhk_is_worldark_starbase = yes }
+    fits_on_slots = { spinal_mount_7 }
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = 1
+        }
+    }
+
+    inline_script = voidark/zones/mbrain/mbrain_uplinks_stacking
+
+    triggered_planet_modifier = {
+        potential = {
+            owner.capital_scope = {
+                has_extra_uplink_capacity = no
+            }
+        }
+        custom_tooltip = voidark_mbrain_core_spinal_hint
+        show_only_custom_tooltip = no
+    }
+
+    custom_tooltip_with_modifiers = voidark_mbrain_core_spinal_tt
+
+    ai_weight = {
+        weight = 100
+    }
+}
