@@ -15,8 +15,8 @@
  current_mbrain_uplink_count_refinery:0 "Current ['building:building_giga_matrioshka_brain_uplink_refinery'] output: §G+[voidark_GetMbrainDelta]%§!"
  current_mbrain_uplink_count_sanctuary:0 "Current ['building:building_giga_matrioshka_brain_uplink_sanctuary'] output: §G+[voidark_GetMbrainDelta]%§!"
 
- sm_voidark_mbrain_stacking:0 "Matrioshka Core: Hawking Cooling Aggregates"
- sm_voidark_mbrain_stacking_desc:0 "Through the forbidden secrets we have acquired, we were able to transfer the excess heat of the computational cores of our $district_xhk_worldark_mbrain_plural$ into energy to stabilize a shrinking black hole. This process effectively allows us to super-cool these computational units. This allows us to make use of the excess capacities our §H$district_xhk_worldark_mbrain_plural$§! provide.\n"
+ sm_voidark_mbrain_stacking:0 "Matrioshka Core: Obscurus Cooling Aggregates"
+ sm_voidark_mbrain_stacking_desc:0 "Through the forbidden secrets we have acquired from the Locus Obscurus system, we were able to transfer the excess heat of the computational cores of our $district_xhk_worldark_mbrain_plural$ into energy to stabilize a shrinking black hole. This process effectively allows us to super-cool these computational units. This allows us to make use of the excess capacities our §H$district_xhk_worldark_mbrain_plural$§! provide.\n"
 
  stacking_uplinks:0 "Stacking Uplinks"
  voidark_mbrain_uplink_research:0 "$stacking_uplinks$: Research"
@@ -57,4 +57,20 @@
 
  voidark_mbrain_core_spinal_hint:0 "$NEW_LINE$£community_in_breach£ §HOnly provides benefits with Uplink capacity surplus!§! £community_in_breach£"
  voidark_mbrain_core_spinal_tt:0 "$NEW_LINE$£anomaly£ Provides stacking benefits for §K$giga_mbrain_uplink$s§! based on uplinks and capacity available.$NEW_LINE$Current surplus capacity: §H[voidark_GetMbrain_surplus]§!"
+
+ voidark_mbrain_initializer:0 "Locus Obscurus"
+ voidark_mbrain_initializer_planet_1:0 "Calculatio Arcana"
+ voidark_mbrain_initializer_asteroid_1: "Abacus Umbrae"
+ voidark_mbrain_initializer_asteroid_2: "Mensura Tacita"
+ voidark_mbrain_initializer_asteroid_3: "Clavis Numerorum"
+ voidark_mbrain_initializer_asteroid_4: "Sigillum Rationis"
+ voidark_mbrain_initializer_asteroid_5: "Computus Noctis"
+ voidark_mbrain_initializer_asteroid_6: "Ciphra Velata"
+ voidark_mbrain_initializer_asteroid_7: "Labyrinthus Calculi"
+ voidark_mbrain_initializer_asteroid_8: "Oraculum Geometricum"
+ voidark_mbrain_initializer_asteroid_9: "Furtiva Summa"
+
+ mbrain_ambient: "Abandoned $matrioshka_brain_5$"
+ voidark_mbrain_initializer_broken_mbrain_desc: "An abandoned, yet seemingly functional $matrioshka_brain_5$. It does not, however, appear to use its calculative powers for any purposes we may benefit from, making it effectively useless."
+ voidark_mbrain_initializer_broken_mbrain_tt: "An elusive, yet abandoned $matrioshka_brain_5$."
 

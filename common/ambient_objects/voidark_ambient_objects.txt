@@ -1,0 +1,8 @@
+ambient_object = {
+    name = "mbrain_ambient"
+    entity = matrioshka_brain_05_entity
+    selectable = yes
+    show_name = yes
+    tooltip = "voidark_mbrain_initializer_broken_mbrain_tt"
+    description = "voidark_mbrain_initializer_broken_mbrain_desc"
+}

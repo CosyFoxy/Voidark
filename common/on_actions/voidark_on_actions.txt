@@ -29,4 +29,9 @@ on_yearly_pulse_country = {
     }
 }
 
+# on_entering_system_first_time = {
+#     events = {
+#         voidark_mbrain.1
+#     }
+# }
 

@@ -1,0 +1,22 @@
+# namespace = voidark_mbrain
+#
+# # Scope = Ship
+# # From = System
+# # FromFrom = Country
+# ship_event = {
+#     id = voidark_mbrain.1
+#     is_triggered_only = yes
+#     hide_window = yes
+#
+#     trigger = {
+#         xhk_is_worldark_ship = yes
+#         owner? = {
+#             xhk_has_worldark_origin = yes
+#             NOT = { has_country_flag = voidark_visited_mbrain_system }
+#         }
+#         NOT = { has_global_flag = matrioshka_brain_disabled }
+#         from = {
+#             has_star_flag = voidark_mbrain_system
+#         }
+#     }
+# }
