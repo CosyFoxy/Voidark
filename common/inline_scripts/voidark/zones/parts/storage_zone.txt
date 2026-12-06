@@ -1,0 +1,39 @@
+base_buildtime = @zone_buildtime
+potential = { # planet scope
+    is_planet_class = xhk_pc_worldark
+    owner? = {
+        has_technology = $TECHNOLOGY$
+    }
+    owner.capital_scope.carrier.ship = {
+        inline_script = {
+            script = voidark/starbase_size_reference/voidark_tier_$TIER$
+        }
+    }
+    $POTENTIAL$
+}
+
+unlock = { # planet scope
+    is_planet_class = xhk_pc_worldark
+    $UNLOCK$
+}
+
+resources = {
+    category = planet_zones
+    cost = {
+        alloys = 500
+        inline_script = {
+            script = voidark/zones/costs/zone_costs_$TIER$
+        }
+    }
+}
+
+max_buildings = $NUM_BUILDINGS$
+districts_per_building = 4
+planet_modifier = {
+    zone_building_slots_add = $NUM_BUILDINGS$
+}
+
+inline_script = {
+    script = zones/shared_city_non_urban_zone_modifiers
+}
+inline_script = voidark/zones/parts/acot_capital_exclude
