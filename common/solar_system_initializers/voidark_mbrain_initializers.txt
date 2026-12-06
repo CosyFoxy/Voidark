@@ -50,12 +50,12 @@ voidark_mbrain_initializer = {
                 }
                 set_ambient_object_flag = o_star_solar_wind
             }
-            # create_ambient_object = {
-            #     type = shroud_storm
-            #     location = this
-            #     use_3d_location = yes
-            #     scale = 2
-            # }
+            create_ambient_object = {
+                type = giga_hypersiphon_storm_1
+                location = this
+                use_3d_location = yes
+                scale = 1
+            }
         }
     }
 
@@ -77,15 +77,15 @@ voidark_mbrain_initializer = {
             prevent_anomaly = yes
             clear_deposits = yes
             save_event_target_as = voidark_mbrain_initializer_planet_1
-            # create_ambient_object = {
-            #     type = shroud_rift_object
-            #     scale = 0.75
-            #     entity_offset_height = -20
-            #     location = this
-            # }
-            # last_created_ambient_object = {
-            #     set_location = prev
-            # }
+            create_ambient_object = {
+                type = dyson_gun_stage_1_impact
+                scale = 0.5
+                entity_offset_height = -15
+                location = this
+            }
+            last_created_ambient_object = {
+                set_location = prev
+            }
         }
     }
 

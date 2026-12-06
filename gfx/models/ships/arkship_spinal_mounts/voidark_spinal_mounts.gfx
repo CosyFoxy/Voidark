@@ -1,0 +1,20 @@
+objectTypes = {
+
+    pdxmesh = {
+        name = "voidark_mbrain_spinal_mount_01_mesh"
+        file = "gfx/models/ships/arkship_spinal_mounts/voidark_mbrain_corespinal.mesh"
+
+    }
+
+    pdxmesh = {
+        name = "voidark_mbrain_spinal_core_mesh"
+        file = "gfx/models/ships/ai_01/ai_01_station_large.mesh"
+
+        animation = { id = "idle"			type = "ai_01_station_large_station_idle_animation" }
+        animation = { id = "death"			type = "ai_01_station_large_death_animation" }
+
+        meshsettings = {
+            texture_diffuse = "ai_01_blue_station_large_diffuse.dds"
+        }
+    }
+}

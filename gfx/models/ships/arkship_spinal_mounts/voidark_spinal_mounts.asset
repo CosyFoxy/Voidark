@@ -1,0 +1,68 @@
+entity = {
+    name = "voidark_mbrain_spinal_mount_01_entity"
+    pdxmesh = "voidark_mbrain_spinal_mount_01_mesh"
+    scale = 2.4
+    game_data = {
+        emissive_recolor_crunch = 3.0
+    }
+    locator = { name = "core" position = { 0 0 -62 } scale = 0.5 }
+    attach = { core = "voidark_mbrain_core_entity"}
+    locator = { name = core3 position = { 0 0 -62 } scale = 0.2 rotation = { 90 0 -45 } }
+    locator = { name = core4 position = { 0 0 -62 } scale = 0.2 rotation = { 90 90 -45 } }
+    attach = { core4 = voidark_mbrain_core2_entity }
+    locator = { name = core3 position = { 0 0 -62 } scale = 4 }
+    attach = { core3 = va_tachyon_lance_turret_windup_entity}
+    attach = { core3 = va_arc_emitter_turret_windup_entity }
+    # attach = { core3 = giga_microquasar_2_rings_1_entity }
+    locator = { name = "core2" position = { 0 0 -62 } scale = 0.25 }
+    attach = { core2 = black_hole_entity }
+
+
+}
+
+entity = {
+    name = "voidark_mbrain_core_entity"
+    pdxmesh = "voidark_mbrain_spinal_core_mesh"
+
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" animation_speed = 2
+        #event = { trigger_once = yes }
+    }
+}
+
+entity = {
+    name = "voidark_mbrain_core2_entity"
+    pdxmesh = "voidark_mbrain_spinal_core_mesh"
+
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" animation_speed = 4
+        #event = { trigger_once = yes }
+    }
+}
+
+entity = {
+    name = "va_arc_emitter_turret_windup_entity"
+
+    default_state = "attack"
+    get_state_from_parent = no
+    playback_rate = 0.2
+    state = {
+        name = "attack" looping = yes state_time = 10
+        event = { time = 0.0 use_parent_nodes = yes node = turret_muzzle_01 particle = "arc_emitter_muzzle_windup_effect" trigger_once = yes keep_particle = yes }
+    }
+}
+
+entity = {
+    name = "va_tachyon_lance_turret_windup_entity"
+
+    default_state = "attack"
+    get_state_from_parent = no
+    playback_rate = 0.2
+    state = {
+        name = "attack" looping = yes state_time = 0.8
+        event = { trigger_once = yes sound = { soundeffect = "tachyon_lance_windup" } }
+
+        event = { time = 0.0 use_parent_nodes = yes node = turret_muzzle_01 particle = "tachyon_lance_muzzle_windup_effect" trigger_once = yes keep_particle = yes }
+    }
+}
+

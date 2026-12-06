@@ -1,6 +1,6 @@
 voidark_mbrain_stacking = {
     icon = GFX_xhk_worldark_corespinal_blackhole_mount
-    section = XHK_ARKSHIP_CORESPINAL_BLACKHOLE_SECTION
+    section = VOIDARK_CORESPINAL_MBRAIN
     construction_days = 1
     starbase_type = arkship
     category = sm_corespinal_cat
