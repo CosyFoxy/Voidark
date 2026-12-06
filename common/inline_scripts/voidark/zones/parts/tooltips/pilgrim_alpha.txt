@@ -1,0 +1,4 @@
+triggered_desc = {
+    trigger = { always = yes }
+    text = zone_voidark_alpha_pilgrim_tt
+}

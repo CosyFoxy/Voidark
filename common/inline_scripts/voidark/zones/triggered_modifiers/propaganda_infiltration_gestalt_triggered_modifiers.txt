@@ -14,7 +14,7 @@ triggered_planet_modifier = {
         always = yes
     }
     modifier = {
-        planet_jobs_patrol_drone_energy_upkeep_add = @[1*$TIER$_mult*extra_upkeep_nerf]
+        planet_jobs_patrol_drone_energy_upkeep_add = @[2*$TIER$_mult*extra_upkeep_nerf]
     }
 }
 

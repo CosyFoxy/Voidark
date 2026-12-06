@@ -453,6 +453,16 @@ xhk_worldark_is_museum_zone_servitor = {
     }
 }
 
+xhk_worldark_is_pilgrim_zone = {
+    OR = {
+        has_zone = { zone = zone_xhk_worldark_pilgrim }
+        has_zone = { zone = zone_voidark_delta_pilgrim }
+        has_zone = { zone = zone_voidark_alpha_pilgrim }
+        has_zone = { zone = zone_voidark_phanon_pilgrim }
+        has_zone = { zone = zone_voidark_stellarite_pilgrim }
+    }
+}
+
 giga_cultivator_hull_buff_trigger = {
     colony? = {
         OR = {

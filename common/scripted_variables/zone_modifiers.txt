@@ -60,6 +60,11 @@
 @voidark_vivarium_phanon_capacity = 120
 @voidark_vivarium_stellarite_capacity = 150
 
+@voidark_pilgrim_reach_per_100_delta = 0.0066
+@voidark_pilgrim_reach_per_100_alpha = 0.0099
+@voidark_pilgrim_reach_per_100_phanon = 0.0132
+@voidark_pilgrim_reach_per_100_stellarite = 0.0165
+
 @delta_mult = 2
 @alpha_mult = 3
 @phanon_mult = 4

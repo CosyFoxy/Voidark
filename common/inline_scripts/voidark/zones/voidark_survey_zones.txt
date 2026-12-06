@@ -34,25 +34,8 @@ triggered_planet_modifier = {
     }
 }
 
-triggered_desc = {
-    trigger = { has_base_survey_zone = yes }
-    text = zone_xhk_worldark_survey_tt
-}
-triggered_desc = {
-    trigger = { has_voidark_survey_zone = { TIER = delta } }
-    text = zone_voidark_delta_survey_tt
-}
-triggered_desc = {
-    trigger = { has_voidark_survey_zone = { TIER = alpha } }
-    text = zone_voidark_alpha_survey_tt
-}
-triggered_desc = {
-    trigger = { has_voidark_survey_zone = { TIER = phanon } }
-    text = zone_voidark_phanon_survey_tt
-}
-triggered_desc = {
-    trigger = { has_voidark_survey_zone = { TIER = stellarite } }
-    text = zone_voidark_stellarite_survey_tt
+inline_script = {
+    script = voidark/zones/parts/tooltips/survey_$TIER$
 }
 
 zone_sets = {
