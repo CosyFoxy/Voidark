@@ -1,4 +1,3 @@
-
 triggered_desc = {
     trigger = { always = yes }
     text = zone_voidark_stellarite_pilgrim_tt

@@ -2,3 +2,4 @@ triggered_desc = {
     trigger = { always = yes }
     text = zone_voidark_delta_survey_tt
 }
+

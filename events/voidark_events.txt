@@ -12,7 +12,6 @@ country_event = {
     immediate = {
         country_event = {
             id = voidark.01
-            days = 2
         }
     }
 }

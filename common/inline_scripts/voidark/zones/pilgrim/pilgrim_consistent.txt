@@ -6,7 +6,7 @@ included_building_sets = {
 # doubled
 inline_script = {
     script = jobs/zone_unity_jobs_add
-    AMOUNT = -250 #todo check
+    AMOUNT = -100
 }
 
 triggered_country_modifier = {
@@ -27,8 +27,7 @@ triggered_planet_modifier = {
 }
 
 inline_script = {
-    script = voidark/zones/pilgrim/pilgrim_consistent
-    TIER = $TIER$
+    script = voidark/zones/parts/tooltips/pilgrim_$TIER$
 }
 
 swap_type = district_voidark_$TIER$_unity_spiritualist
