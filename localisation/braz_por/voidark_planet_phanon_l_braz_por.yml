@@ -196,6 +196,10 @@
   zone_voidark_phanon_mbrain:99 "§R$concept_phanon_tier$ $zone_xhk_worldark_mbrain$§!"
   zone_voidark_phanon_mbrain_desc:99 "$zone_xhk_worldark_mbrain_desc$"
   
+  zone_voidark_phanon_pilgrim:99 "§R$concept_phanon_tier$ $zone_xhk_worldark_pilgrim$§!"
+  zone_voidark_phanon_pilgrim_desc:99 "$zone_xhk_worldark_pilgrim_desc$"
+  zone_voidark_phanon_pilgrim_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetBureaucratPlural]: §G+$@voidark_pilgrim_reach_per_100_phanon|%2$§! $mod_colony_ideological_reach_mult$"
+  
   #DISTRICTS ------------------------------------------------------------------
   district_voidark_phanon_city:99 "§R$concept_phanon_tier$ $district_xhk_worldark_city$§!"
   district_voidark_phanon_city_desc:99 "$district_ark_city_desc$"
