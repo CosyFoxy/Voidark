@@ -4,7 +4,7 @@ voidark_extraction_hub_ae = {
     icon = "GFX_voidark_extraction_hub_ae"
     category = sm_colony_cat
     starbase_limit = {
-        base = -1
+        base = 1
     }
     inline_script = {
         script = voidark/starbase_buildings/colony_components_base
