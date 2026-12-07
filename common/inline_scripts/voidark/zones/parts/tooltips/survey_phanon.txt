@@ -1,0 +1,5 @@
+triggered_desc = {
+    trigger = { always = yes }
+    text = zone_voidark_phanon_survey_tt
+}
+

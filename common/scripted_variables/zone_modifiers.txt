@@ -45,10 +45,10 @@
 @voidark_museum_dystopian_phanon_per_district = 0.28
 @voidark_museum_dystopian_stellarite_per_district = 0.36
 
-@voidark_museum_gestalt_delta_per_100 = 0.0066
-@voidark_museum_gestalt_alpha_per_100 = 0.0099
-@voidark_museum_gestalt_phanon_per_100 = 0.0132
-@voidark_museum_gestalt_stellarite_per_100 = 0.0165
+@voidark_museum_gestalt_delta_per_100 = 0.01
+@voidark_museum_gestalt_alpha_per_100 = 0.015
+@voidark_museum_gestalt_phanon_per_100 = 0.02
+@voidark_museum_gestalt_stellarite_per_100 = 0.025
 
 @voidark_museum_servitor_delta_per_district = 0.04
 @voidark_museum_servitor_alpha_per_district = 0.08
@@ -59,6 +59,11 @@
 @voidark_vivarium_alpha_capacity = 90
 @voidark_vivarium_phanon_capacity = 120
 @voidark_vivarium_stellarite_capacity = 150
+
+@voidark_pilgrim_reach_per_100_delta = 0.0066
+@voidark_pilgrim_reach_per_100_alpha = 0.0099
+@voidark_pilgrim_reach_per_100_phanon = 0.0132
+@voidark_pilgrim_reach_per_100_stellarite = 0.0165
 
 @delta_mult = 2
 @alpha_mult = 3

@@ -179,6 +179,10 @@
  zone_voidark_delta_mbrain:0 "§E$concept_delta_tier$ $zone_xhk_worldark_mbrain$§!"
  zone_voidark_delta_mbrain_desc:0 "$zone_xhk_worldark_mbrain_desc$"
 
+ zone_voidark_delta_pilgrim:0 "§E$concept_delta_tier$ $zone_xhk_worldark_pilgrim$§!"
+ zone_voidark_delta_pilgrim_desc:0 "$zone_xhk_worldark_pilgrim_desc$"
+ zone_voidark_delta_pilgrim_tt:0 "§ISpecial Effect:§!\n- Per §Y100§! [GetBureaucratPlural]: §G+$@voidark_pilgrim_reach_per_100_delta|%2$§! $mod_colony_ideological_reach_mult$"
+
 #DISTRICTS ------------------------------------------------------------------
  district_voidark_delta_city:0 "§E$concept_delta_tier$ $district_xhk_worldark_city$§!"
  district_voidark_delta_city_desc:0 "$district_ark_city_desc$"

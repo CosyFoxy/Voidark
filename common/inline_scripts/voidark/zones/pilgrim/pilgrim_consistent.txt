@@ -1,0 +1,38 @@
+included_building_sets = {
+    unity
+    urban_automation
+}
+
+# doubled
+inline_script = {
+    script = jobs/zone_unity_jobs_add
+    AMOUNT = -100
+}
+
+triggered_country_modifier = {
+    potential = {
+        always = yes
+    }
+    colony_ideological_reach_mult = 1
+    mult = value:xhk_worldark_pilgrim_reach_bonus
+}
+
+triggered_planet_modifier = {
+    potential = {
+        always = yes
+    }
+    modifier = {
+        planet_bureaucrats_consumer_goods_upkeep_add = @[0.5*extra_upkeep_nerf*$TIER$_mult]
+    }
+}
+
+inline_script = {
+    script = voidark/zones/parts/tooltips/pilgrim_$TIER$
+}
+
+swap_type = district_voidark_$TIER$_unity_spiritualist
+swap_type_weight = 5
+
+zone_sets = { xhk_worldark_unity }
+ai_weight_coefficient = 0.5
+ai_priority = 15

@@ -395,3 +395,33 @@ xhk_worldark_mbrain_levels = {
     }
     min = 1
 }
+
+#### PILGRIM
+
+xhk_worldark_pilgrim_reach_bonus = {
+    base = 0
+    add = value:count_owned_job_workforce|JOB|bureaucrat|
+    add = value:count_owned_job_workforce|JOB|acot_priest|
+    add = value:count_owned_job_workforce|JOB|phanon_priest|
+    add = value:count_owned_job_workforce|JOB|stellarite_priest|
+    modifier = {
+        has_zone = { zone = zone_xhk_worldark_pilgrim }
+        mult = @xhk_worldark_pilgrim_reach_per_100
+    }
+    modifier = {
+        has_zone = { zone = zone_voidark_delta_pilgrim }
+        mult = @[xhk_worldark_pilgrim_reach_per_100*2]
+    }
+    modifier = {
+        has_zone = { zone = zone_voidark_alpha_pilgrim }
+        mult = @[xhk_worldark_pilgrim_reach_per_100*3]
+    }
+    modifier = {
+        has_zone = { zone = zone_voidark_phanon_pilgrim }
+        mult = @[xhk_worldark_pilgrim_reach_per_100*4]
+    }
+    modifier = {
+        has_zone = { zone = zone_voidark_stellarite_pilgrim }
+        mult = @[xhk_worldark_pilgrim_reach_per_100*5]
+    }
+}

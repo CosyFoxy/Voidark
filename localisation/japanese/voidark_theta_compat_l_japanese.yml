@@ -1,0 +1,4 @@
+﻿l_japanese:
+  d_voidark_theta_compat_deposit:99 "Aetherophasic Shroud Tunnel"
+  d_voidark_theta_compat_deposit_desc:99 "An active connection to the summoned Shroudmaster allows us to harness §UPerfect Runic Energy§! from the Void."
+  mod_planet_giga_dark_matter_weavers_sm_sr_perfect_runic_energy_produces_add:99 "£theta_energy£ $produced_from$ $giga_planet_giga_dark_matter_weavers_mod_suffix$"

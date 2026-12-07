@@ -1290,21 +1290,6 @@ zone_voidark_delta_spiritualist = {
         AMOUNT = @scaling_district_1_job
     }
 
-    triggered_planet_modifier = {
-        potential = {
-            exists = owner
-            owner = {
-                is_death_cult_empire = yes
-            }
-            OR = {
-                has_building = building_sacrificial_temple_1
-                has_building = building_sacrificial_temple_2
-                has_building = building_sacrificial_temple_3
-            }
-        }
-        job_mortal_initiate_add = 100
-    }
-
     inline_script = {
         script = jobs/zone_unity_jobs_add
         AMOUNT = -100
@@ -1323,6 +1308,39 @@ zone_voidark_delta_spiritualist = {
     zone_sets = { xhk_worldark_unity }
     ai_weight_coefficient = 0.5
     ai_priority = 15
+}
+
+zone_voidark_delta_pilgrim = {
+    icon = GFX_district_specialization_voidark_delta_ordinance_naval
+    inline_script = {
+        script = voidark/zones/parts/basics_zones
+        NUM_BUILDINGS = 3
+        ZONE_BUILDINGS_TYPE = small
+        UNLOCK = ""
+        TIER = delta
+        POTENTIAL = "
+            exists = owner
+            owner = {
+                is_gestalt = no
+                is_spiritualist = yes
+                has_technology = tech_galactic_halls
+            }
+        "
+        TECHNOLOGY = "tech_voidark_delta"
+    }
+
+    inline_script = {
+        script = voidark/jobs/jobs_add/voidark_jobs_add
+        JOB = acot_priest
+        GESTALT_JOB = acot_priest
+        AMOUNT = 50
+    }
+
+    inline_script = {
+        script = voidark/zones/pilgrim/pilgrim_consistent
+        TIER = delta
+    }
+
 }
 
 zone_voidark_delta_servitor = {
@@ -2418,12 +2436,10 @@ zone_voidark_delta_ordinance_full_batteries = {
 zone_voidark_delta_storage = {
     icon = GFX_district_specialization_voidark_delta_storage
     inline_script = {
-        script = voidark/zones/parts/basics_zones
-        NUM_BUILDINGS = 1
-        ZONE_BUILDINGS_TYPE = fixed
+        script = voidark/zones/parts/storage_zone
+        NUM_BUILDINGS = 3
         UNLOCK = ""
         TIER = delta
-
         POTENTIAL = ""
         TECHNOLOGY = "tech_voidark_delta"
     }
@@ -2438,6 +2454,9 @@ zone_voidark_delta_storage = {
         building_acot_ae_resource_silo
         building_phanon_resource_silo
         building_stellarite_resource_silo
+        building_doa_silo_1
+        building_doa_silo_2
+        building_doa_silo_3
     }
 
     triggered_district_country_modifier = {
