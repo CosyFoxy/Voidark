@@ -193,7 +193,7 @@ zone_voidark_alpha_infiltration = {
     #NORMAL REMOVE
     inline_script = {
         script = jobs/zone_factory_add
-        AMOUNT = -50
+        AMOUNT = -100
     }
 
 
@@ -241,7 +241,7 @@ zone_voidark_alpha_propaganda = {
     #NORMAL REMOVE
     inline_script = {
         script = jobs/zone_factory_add
-        AMOUNT = -50
+        AMOUNT = -100
     }
 
     inline_script = {
@@ -286,6 +286,20 @@ zone_voidark_alpha_infiltration_propaganda = {
     inline_script = {
         script = voidark/zones/triggered_modifiers/propaganda_infiltration_triggered_modifiers
         TIER = alpha
+    }
+
+    #ACOT ADD
+    inline_script = {
+        script = voidark/jobs/jobs_add/voidark_jobs_add
+        JOB = ae_artisan
+        GESTALT_JOB = ae_artisan_drone
+        AMOUNT = 25
+    }
+
+    #NORMAL REMOVE
+    inline_script = {
+        script = jobs/zone_factory_add
+        AMOUNT = -100
     }
 
     swap_type = district_voidark_alpha_factory

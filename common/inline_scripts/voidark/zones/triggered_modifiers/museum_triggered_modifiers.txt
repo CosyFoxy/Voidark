@@ -1,7 +1,7 @@
 # doubled
 inline_script = {
     script = jobs/zone_entertainers_add
-    AMOUNT = -50
+    AMOUNT = -100
 }
 
 triggered_country_modifier = {
