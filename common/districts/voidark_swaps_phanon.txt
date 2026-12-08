@@ -71,7 +71,7 @@ district_voidark_phanon_factory = {
         OVERLAY_ICON = GFX_district_consumer_goods
     }
     inline_script = {
-        script = voidark/districts/flavor/voidark_single_flavor_factory
+        script = voidark/districts/flavor/voidark_per_zone_flavor
         TIER = phanon
         TYPE = factory
     }

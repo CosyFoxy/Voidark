@@ -440,5 +440,5 @@
   
   district_voidark_alpha_mbrain:99 "§B$concept_alpha_tier$ $district_xhk_worldark_mbrain$§!"
   district_voidark_alpha_mbrain_desc:99 "$district_xhk_worldark_mbrain_desc$"
-  district_voidark_alpha_mbrain_plural:99 "§B$concept_alpha_tier$ $district_xhk_worldark_mbrain_plural$§!"
+  district_voidark_alpha_mbrain_plural:99 "§B$concept_alpha_tier$ M-Brain Nodes§!"
   flavor_district_voidark_alpha_mbrain:99 "§YNeural Hypernetwork§!"

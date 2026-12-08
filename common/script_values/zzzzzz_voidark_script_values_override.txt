@@ -85,23 +85,23 @@ xhk_worldark_infiltration = {
     add = value:count_owned_job_workforce|JOB|stellarite_artisan|
     add = value:count_owned_job_workforce|JOB|stellarite_artisan_drone|
     modifier = {
-        has_base_infiltration_zone = yes
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_infiltration }}
         mult = @xhk_worldark_infiltration_per_100
     }
     modifier = {
-        has_voidark_infiltration_zone = { TIER = delta }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_infiltration }}
         mult = @[xhk_worldark_infiltration_per_100*2]
     }
     modifier = {
-        has_voidark_infiltration_zone= { TIER = alpha }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_infiltration }}
         mult = @[xhk_worldark_infiltration_per_100*3]
     }
     modifier = {
-        has_voidark_infiltration_zone = { TIER = phanon }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_infiltration }}
         mult = @[xhk_worldark_infiltration_per_100*4]
     }
     modifier = {
-        has_voidark_infiltration_zone = { TIER = stellarite }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_infiltration }}
         mult = @[xhk_worldark_infiltration_per_100*5]
     }
 }
@@ -115,23 +115,23 @@ xhk_worldark_infiltration_gestalt = {
     add = value:count_owned_job_workforce|JOB|phanon_enforcer_drone|
     add = value:count_owned_job_workforce|JOB|stellarite_enforcer_drone|
     modifier = {
-        has_base_infiltration_gestalt_zone = yes
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_infiltration_gestalt }}
         mult = @xhk_worldark_infiltration_per_100
     }
     modifier = {
-        has_voidark_infiltration_gestalt_zone = { TIER = delta }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_infiltration_gestalt }}
         mult = @[xhk_worldark_infiltration_per_100*2]
     }
     modifier = {
-        has_voidark_infiltration_gestalt_zone = { TIER = alpha }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_infiltration_gestalt }}
         mult = @[xhk_worldark_infiltration_per_100*3]
     }
     modifier = {
-        has_voidark_infiltration_gestalt_zone = { TIER = phanon }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_infiltration_gestalt }}
         mult = @[xhk_worldark_infiltration_per_100*4]
     }
     modifier = {
-        has_voidark_infiltration_gestalt_zone = { TIER = stellarite }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_infiltration_gestalt }}
         mult = @[xhk_worldark_infiltration_per_100*5]
     }
 }
@@ -145,23 +145,23 @@ xhk_worldark_museum_specimen_bonus = {
     add = value:count_owned_job_workforce|JOB|phanon_entertainer|
     add = value:count_owned_job_workforce|JOB|stellarite_entertainer|
     modifier = {
-        has_base_museum_zone = yes
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_museum }}
         mult = @xhk_worldark_museum_specimen_per_100
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = delta }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_museum }}
         mult = @[xhk_worldark_museum_specimen_per_100*2]
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = alpha }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_museum }}
         mult = @[xhk_worldark_museum_specimen_per_100*3]
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = phanon }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_museum }}
         mult = @[xhk_worldark_museum_specimen_per_100*4]
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = stellarite }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_museum }}
         mult = @[xhk_worldark_museum_specimen_per_100*5]
     }
 }
@@ -172,23 +172,23 @@ xhk_worldark_museum_dystopian_specimen_display = {
     base = 0
     add = value:xhk_worldark_museum_dystopian_districts
     modifier = {
-        has_base_museum_zone = yes
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_museum_dystopian}}
         mult = @xhk_worldark_museum_dystopian_specimen_per_district
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = delta }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_museum_dystopian }}
         mult = @voidark_museum_dystopian_delta_per_district
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = alpha }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_museum_dystopian }}
         mult = @voidark_museum_dystopian_alpha_per_district
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = phanon }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_museum_dystopian }}
         mult = @voidark_museum_dystopian_phanon_per_district
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = stellarite }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_museum_dystopian }}
         mult = @voidark_museum_dystopian_stellarite_per_district
     }
     mult = 100
@@ -204,23 +204,43 @@ xhk_worldark_museum_gestalt_specimen_bonus = {
     add = value:count_owned_job_workforce|JOB|voidark_phanon_coordinator|
     add = value:count_owned_job_workforce|JOB|voidark_stellarite_coordinator|
     modifier = {
-        has_base_museum_zone = yes
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_museum_gestalt }}
         mult = @xhk_worldark_museum_gestalt_specimen_per_100
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = delta }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_delta_museum_machine }
+                has_zone = { zone = zone_voidark_delta_museum_hive }
+            }
+        }
         mult = @[xhk_worldark_museum_gestalt_specimen_per_100*2]
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = alpha }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_alpha_museum_machine }
+                has_zone = { zone = zone_voidark_alpha_museum_hive }
+            }
+        }
         mult = @[xhk_worldark_museum_gestalt_specimen_per_100*3]
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = phanon }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_phanon_museum_machine }
+                has_zone = { zone = zone_voidark_phanon_museum_hive }
+            }
+        }
         mult = @[xhk_worldark_museum_gestalt_specimen_per_100*4]
     }
     modifier = {
-        has_voidark_museum_zone = { TIER = stellarite }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_stellarite_museum_machine }
+                has_zone = { zone = zone_voidark_stellarite_museum_hive }
+            }
+        }
         mult = @[xhk_worldark_museum_gestalt_specimen_per_100*5]
     }
 }
@@ -231,23 +251,23 @@ xhk_worldark_vivarium_capacity_display = {
     base = 0
     add = value:xhk_worldark_vivarium_districts
     modifier = {
-        has_base_vivarium_zone = yes
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_vivarium }}
         mult = @xhk_worldark_vivarium_capacity
     }
     modifier = {
-        has_voidark_vivarium_zone = { TIER = delta }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_vivarium }}
         mult = @[xhk_worldark_vivarium_capacity*2]
     }
     modifier = {
-        has_voidark_vivarium_zone = { TIER = alpha }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_vivarium }}
         mult = @[xhk_worldark_vivarium_capacity*3]
     }
     modifier = {
-        has_voidark_vivarium_zone = { TIER = phanon }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_vivarium }}
         mult = @[xhk_worldark_vivarium_capacity*4]
     }
     modifier = {
-        has_voidark_vivarium_zone = { TIER = stellarite }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_vivarium }}
         mult = @[xhk_worldark_vivarium_capacity*5]
     }
 }
@@ -259,23 +279,48 @@ xhk_worldark_survey_bonus = {
     add = value:count_owned_job_workforce|JOB|ark_harvester|
     add = value:count_owned_job_workforce|JOB|ark_harvester_gestalt|
     modifier = {
-        has_base_survey_zone = yes
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_xhk_worldark_survey }
+                has_zone = { zone = zone_xhk_worldark_survey_decompressor }
+            }
+        }
         mult = @xhk_worldark_survey_bonus_per_100
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = delta }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_delta_survey }
+                has_zone = { zone = zone_voidark_delta_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_bonus_per_100*1.5]
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = alpha }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_alpha_survey }
+                has_zone = { zone = zone_voidark_alpha_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_bonus_per_100*2]
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = phanon }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_phanon_survey }
+                has_zone = { zone = zone_voidark_phanon_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_bonus_per_100*2.5]
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = stellarite }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_stellarite_survey }
+                has_zone = { zone = zone_voidark_stellarite_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_bonus_per_100*3]
     }
 }
@@ -285,23 +330,48 @@ xhk_worldark_survey_speed_bonus = {
     add = value:count_owned_job_workforce|JOB|ark_harvester|
     add = value:count_owned_job_workforce|JOB|ark_harvester_gestalt|
     modifier = {
-        has_base_survey_zone = yes
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_xhk_worldark_survey }
+                has_zone = { zone = zone_xhk_worldark_survey_decompressor }
+            }
+        }
         mult = @xhk_worldark_survey_speed_per_100
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = delta }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_delta_survey }
+                has_zone = { zone = zone_voidark_delta_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_speed_per_100*1.5]
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = alpha }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_alpha_survey }
+                has_zone = { zone = zone_voidark_alpha_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_speed_per_100*2]
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = phanon }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_phanon_survey }
+                has_zone = { zone = zone_voidark_phanon_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_speed_per_100*2.5]
     }
     modifier = {
-        has_voidark_survey_zone = { TIER = stellarite }
+        owner.capital_scope? = {
+            OR = {
+                has_zone = { zone = zone_voidark_stellarite_survey }
+                has_zone = { zone = zone_voidark_stellarite_survey_decompressor }
+            }
+        }
         mult = @[xhk_worldark_survey_speed_per_100*3]
     }
 }
@@ -327,19 +397,19 @@ xhk_worldark_deep_sleep_jobs_per_district = {
         add = @xhk_worldark_deep_sleep_jobs_per_level
     }
     modifier = {
-        has_voidark_deep_sleep_zone = { TIER = delta }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_deep_sleep }}
         add = @[xhk_worldark_deep_sleep_jobs_per_level*2]
     }
     modifier = {
-        has_voidark_deep_sleep_zone = { TIER = alpha }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_deep_sleep }}
         add = @[xhk_worldark_deep_sleep_jobs_per_level*3]
     }
     modifier = {
-        has_voidark_deep_sleep_zone = { TIER = phanon }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_deep_sleep }}
         add = @[xhk_worldark_deep_sleep_jobs_per_level*4]
     }
     modifier = {
-        has_voidark_deep_sleep_zone = { TIER = stellarite }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_deep_sleep }}
         add = @[xhk_worldark_deep_sleep_jobs_per_level*5]
     }
 }
@@ -349,23 +419,23 @@ xhk_worldark_storage_nomad_reserves_display = {
     base = 0
     add = value:xhk_worldark_storage_levels
     modifier = {
-        has_base_storage_zone = yes
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_storage } }
         mult = @xhk_worldark_storage_nomad_reserves
     }
     modifier = {
-        has_zone = { zone = zone_voidark_delta_storage }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_storage } }
         mult = @[xhk_worldark_storage_nomad_reserves+500]
     }
     modifier = {
-        has_zone = { zone = zone_voidark_alpha_storage }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_storage } }
         mult = @[xhk_worldark_storage_nomad_reserves+1000]
     }
     modifier = {
-        has_zone = { zone = zone_voidark_phanon_storage }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_storage } }
         mult = @[xhk_worldark_storage_nomad_reserves+1500]
     }
     modifier = {
-        has_zone = { zone = zone_voidark_stellarite_storage }
+        owner.capital_scope? =has_zone = { zone = zone_voidark_stellarite_storage }{}
         mult = @[xhk_worldark_storage_nomad_reserves+2000]
     }
 }
@@ -378,19 +448,19 @@ xhk_worldark_mbrain_levels = {
     base = 0
     add = value:count_districts|TYPE|xhk_worldark_mbrain|
     modifier = {
-        has_zone = { zone = zone_voidark_delta_mbrain }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_mbrain } }
         mult = 2
     }
     modifier = {
-        has_zone = { zone = zone_voidark_alpha_mbrain }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_mbrain } }
         mult = 3
     }
     modifier = {
-        has_zone = { zone = zone_voidark_phanon_mbrain }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_mbrain } }
         mult = 4
     }
     modifier = {
-        has_zone = { zone = zone_voidark_stellarite_mbrain }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_mbrain } }
         mult = 5
     }
     min = 1
@@ -405,23 +475,23 @@ xhk_worldark_pilgrim_reach_bonus = {
     add = value:count_owned_job_workforce|JOB|phanon_priest|
     add = value:count_owned_job_workforce|JOB|stellarite_priest|
     modifier = {
-        has_zone = { zone = zone_xhk_worldark_pilgrim }
+        owner.capital_scope? = { has_zone = { zone = zone_xhk_worldark_pilgrim } }
         mult = @xhk_worldark_pilgrim_reach_per_100
     }
     modifier = {
-        has_zone = { zone = zone_voidark_delta_pilgrim }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_delta_pilgrim } }
         mult = @[xhk_worldark_pilgrim_reach_per_100*2]
     }
     modifier = {
-        has_zone = { zone = zone_voidark_alpha_pilgrim }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_alpha_pilgrim } }
         mult = @[xhk_worldark_pilgrim_reach_per_100*3]
     }
     modifier = {
-        has_zone = { zone = zone_voidark_phanon_pilgrim }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_phanon_pilgrim } }
         mult = @[xhk_worldark_pilgrim_reach_per_100*4]
     }
     modifier = {
-        has_zone = { zone = zone_voidark_stellarite_pilgrim }
+        owner.capital_scope? = { has_zone = { zone = zone_voidark_stellarite_pilgrim } }
         mult = @[xhk_worldark_pilgrim_reach_per_100*5]
     }
 }

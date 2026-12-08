@@ -449,5 +449,5 @@
 
  district_voidark_stellarite_mbrain:0 "§H$concept_stellarite_tier$ $district_xhk_worldark_mbrain$§!"
  district_voidark_stellarite_mbrain_desc:0 "$district_xhk_worldark_mbrain_desc$"
- district_voidark_stellarite_mbrain_plural:0 "§H$concept_stellarite_tier$ $district_xhk_worldark_mbrain_plural$§!"
+ district_voidark_stellarite_mbrain_plural:0 "§H$concept_stellarite_tier$ M-Brain Nodes§!"
  flavor_district_voidark_stellarite_mbrain:0 "§YNeural Hypernetwork§!"
