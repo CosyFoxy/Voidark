@@ -442,5 +442,5 @@
 
  district_voidark_delta_mbrain:0 "§E$concept_delta_tier$ $district_xhk_worldark_mbrain$§!"
  district_voidark_delta_mbrain_desc:0 "$district_xhk_worldark_mbrain_desc$"
- district_voidark_delta_mbrain_plural:0 "§E$concept_delta_tier$ $district_xhk_worldark_mbrain_plural$§!"
+ district_voidark_delta_mbrain_plural:0 "§E$concept_delta_tier$ M-Brain Nodes§!"
  flavor_district_voidark_delta_mbrain:0 "§YNeural Hypernetwork§!"

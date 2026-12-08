@@ -323,119 +323,147 @@ is_rogue_servitor_empire = {
 
 
 has_base_survey_zone = {
-    OR = {
-        has_zone = {
-            zone = zone_xhk_worldark_survey
-        }
-        has_zone = {
-            zone = zone_xhk_worldark_survey_decompressor
+    capital_scope? = {
+        OR = {
+            has_zone = {
+                zone = zone_xhk_worldark_survey
+            }
+            has_zone = {
+                zone = zone_xhk_worldark_survey_decompressor
+            }
         }
     }
 }
 
 has_voidark_survey_zone = {
-    OR = {
-        has_zone = {
-            zone = zone_voidark_$TIER$_survey
-        }
-        has_zone = {
-            zone = zone_voidark_$TIER$_survey_decompressor
+    capital_scope? = {
+        OR = {
+            has_zone = {
+                zone = zone_voidark_$TIER$_survey
+            }
+            has_zone = {
+                zone = zone_voidark_$TIER$_survey_decompressor
+            }
         }
     }
 }
 
 
 has_base_infiltration_zone = {
-    has_zone = {
-        zone = zone_xhk_worldark_infiltration
+    capital_scope? = {
+        has_zone = {
+            zone = zone_xhk_worldark_infiltration
+        }
     }
 }
 
 has_base_infiltration_gestalt_zone = {
-    has_zone = {
-        zone = zone_xhk_worldark_infiltration
+    capital_scope? = {
+        has_zone = {
+            zone = zone_xhk_worldark_infiltration
+        }
     }
 }
 
 has_voidark_infiltration_zone = {
-    has_zone = {
-        zone = zone_voidark_$TIER$_infiltration
+    capital_scope? = {
+        has_zone = {
+            zone = zone_voidark_$TIER$_infiltration
+        }
     }
 }
 
 has_voidark_infiltration_gestalt_zone = {
-    has_zone = {
-        zone = zone_voidark_$TIER$_infiltration_gestalt
+    capital_scope? = {
+        has_zone = {
+            zone = zone_voidark_$TIER$_infiltration_gestalt
+        }
     }
 }
 
 has_voidark_propaganda_zone = {
-    has_zone = {
-        zone = zone_voidark_$TIER$_propaganda
+    capital_scope? = {
+        has_zone = {
+            zone = zone_voidark_$TIER$_propaganda
+        }
     }
 }
 
 has_voidark_infiltration_propaganda_zone = {
-    has_zone = {
-        zone = zone_voidark_$TIER$_infiltration_propaganda
+    capital_scope? = {
+        has_zone = {
+            zone = zone_voidark_$TIER$_infiltration_propaganda
+        }
     }
 }
 
 
 has_base_museum_zone = {
-    OR = {
-        has_zone = {
-            zone = zone_xhk_worldark_museum
-        }
-        has_zone = {
-            zone = zone_xhk_worldark_museum_dystopian
-        }
-        has_zone = {
-            zone = zone_xhk_worldark_museum_gestalt
+    capital_scope? = {
+        OR = {
+            has_zone = {
+                zone = zone_xhk_worldark_museum
+            }
+            has_zone = {
+                zone = zone_xhk_worldark_museum_dystopian
+            }
+            has_zone = {
+                zone = zone_xhk_worldark_museum_gestalt
+            }
         }
     }
 }
 
 has_voidark_museum_zone = {
-    OR = {
-        has_zone = {
-            zone = zone_voidark_$TIER$_museum
-        }
-        has_zone = {
-            zone = zone_voidark_$TIER$_museum_dystopian
-        }
-        has_zone = {
-            zone = zone_voidark_$TIER$_museum_gestalt
+    capital_scope? = {
+        OR = {
+            has_zone = {
+                zone = zone_voidark_$TIER$_museum
+            }
+            has_zone = {
+                zone = zone_voidark_$TIER$_museum_dystopian
+            }
+            has_zone = {
+                zone = zone_voidark_$TIER$_museum_gestalt
+            }
         }
     }
 }
 
 has_base_vivarium_zone = {
-    has_zone = {
-        zone = zone_xhk_worldark_vivarium
+    capital_scope? = {
+        has_zone = {
+            zone = zone_xhk_worldark_vivarium
+        }
     }
 }
 
 has_voidark_vivarium_zone = {
-    has_zone = {
-        zone = zone_voidark_$TIER$_vivarium
+    capital_scope? = {
+        has_zone = {
+            zone = zone_voidark_$TIER$_vivarium
+        }
     }
 }
 
 has_base_storage_zone = {
-    has_zone = {
-        zone = zone_xhk_worldark_storage
+    capital_scope? = {
+        has_zone = {
+            zone = zone_xhk_worldark_storage
+        }
     }
 }
 
 has_voidark_deep_sleep_zone = {
-    has_zone = {
-        zone = zone_voidark_$TIER$_deep_sleep
+    capital_scope? = {
+        has_zone = {
+            zone = zone_voidark_$TIER$_deep_sleep
+        }
     }
 }
 
 is_full_battery_zone_trigger = {
-    colony? = {
+    capital_scope? = {
         OR = {
             has_zone = { zone = zone_xhk_worldark_ordinance_full_batteries }
             has_zone = { zone = zone_voidark_delta_ordinance_full_batteries }
@@ -447,7 +475,7 @@ is_full_battery_zone_trigger = {
 }
 
 has_voidark_ordnance_zone = {
-    colony? = {
+    capital_scope? = {
         OR = {
             has_zone = { zone = zone_voidark_$TIER$_ordinance_energy }
             has_zone = { zone = zone_voidark_$TIER$_ordinance_naval }

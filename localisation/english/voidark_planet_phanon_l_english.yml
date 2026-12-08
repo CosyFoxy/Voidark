@@ -463,5 +463,5 @@
 
  district_voidark_phanon_mbrain:0 "§R$concept_phanon_tier$ $district_xhk_worldark_mbrain$§!"
  district_voidark_phanon_mbrain_desc:0 "$district_xhk_worldark_mbrain_desc$"
- district_voidark_phanon_mbrain_plural:0 "§R$concept_phanon_tier$ $district_xhk_worldark_mbrain_plural$§!"
+ district_voidark_phanon_mbrain_plural:0 "§R$concept_phanon_tier$ M-Brain Nodes§!"
  flavor_district_voidark_phanon_mbrain:0 "§YNeural Hypernetwork§!"

@@ -1,0 +1,4 @@
+triggered_name = {
+    trigger = { owner.capital_scope = { has_zone = { zone = zone_voidark_$TIER$_$TYPE$ }}}
+    text = flavor_district_voidark_$TIER$_$TYPE$
+}
