@@ -1,0 +1,8 @@
+objectTypes = {
+    pdxparticle = {
+        name = "voidark_lightning"
+        type = "voidark_lightning"
+
+        scale = 1.5
+    }
+}

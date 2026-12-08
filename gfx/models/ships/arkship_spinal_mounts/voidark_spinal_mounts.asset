@@ -3,66 +3,75 @@ entity = {
     pdxmesh = "voidark_mbrain_spinal_mount_01_mesh"
     scale = 2.4
     game_data = {
-        emissive_recolor_crunch = 3.0
+        emissive_recolor_crunch = 3
     }
-    locator = { name = "core" position = { 0 0 -62 } scale = 0.5 }
-    attach = { core = "voidark_mbrain_core_entity"}
-    locator = { name = core3 position = { 0 0 -62 } scale = 0.2 rotation = { 90 0 -45 } }
-    locator = { name = core4 position = { 0 0 -62 } scale = 0.2 rotation = { 90 90 -45 } }
-    attach = { core4 = voidark_mbrain_core2_entity }
-    locator = { name = core3 position = { 0 0 -62 } scale = 4 }
-    attach = { core3 = va_tachyon_lance_turret_windup_entity}
-    attach = { core3 = va_arc_emitter_turret_windup_entity }
-    # attach = { core3 = giga_microquasar_2_rings_1_entity }
-    locator = { name = "core2" position = { 0 0 -62 } scale = 0.25 }
-    attach = { core2 = black_hole_entity }
+    locator = { name = "black_hole" position = { 0 0 -61 } scale = 0.17 rotation = { 0 0 0 } }
+    attach = { black_hole = quasar_black_hole_entity }
 
+    locator = { name = "black_hole_light" position = { 0 0 -61 } rotation = { 0 90 0 } scale = 0.7 }
+    attach = { black_hole_light = voidark_core_light }
 
+    locator = { name = "lightning" position = { 0 0 -61 } scale = 1.5 }
+    attach = { lightning = voidark_lightning }
+
+    locator = { name = ai_station position = { 0 0 -61 } scale = 0.5 rotation = { 0 -90 0 } }
+    attach = { ai_station = colossus_neutron_planet_windup_entity }
+    attach = { ai_station = voidark_mbrain_core_entity }
+
+    locator = { name = column_beam position = { 0 0 -50 } rotation = { 0 -90 0 } }
+    attach = { column_beam = voidark_column_beam }
+
+    locator = { name = "laser_1" position = { 0 5 -53 } scale = 1 rotation = { 0 -30 0 } }
+    attach = { laser_1 = blokkat_fighter_entity }
+    attach = { laser_1 = voidark_laser_entity }
+
+    locator = { name = "laser_2" position = { 4.3 -2.3 -53 } scale = 1 rotation = { 27 17 -3 } }
+    attach = { laser_2 = blokkat_fighter_entity }
+    attach = { laser_2 = voidark_laser_entity }
+
+    locator = { name = "laser_3" position = { -4.3 -2.3 -53 } scale = 1 rotation = { -27 17 3 } }
+    attach = { laser_3 = blokkat_fighter_entity }
+    attach = { laser_3 = voidark_laser_entity }
 }
 
 entity = {
     name = "voidark_mbrain_core_entity"
     pdxmesh = "voidark_mbrain_spinal_core_mesh"
-
+    scale = 0.5
     default_state = "idle"
-    state = { name = "idle" animation = "idle" animation_speed = 2
-        #event = { trigger_once = yes }
+    state = { name = "idle" animation = "idle" animation_speed = 4 }
+}
+
+entity = {
+    name = "voidark_column_beam"
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" animation_speed = 1
+        start_event = { node = "inner_beam_1" particle = "matde_platform_beam_effect" keep_particle = yes trigger_once = yes }
     }
 }
 
 entity = {
-    name = "voidark_mbrain_core2_entity"
-    pdxmesh = "voidark_mbrain_spinal_core_mesh"
-
+    name = "voidark_laser_entity"
     default_state = "idle"
-    state = { name = "idle" animation = "idle" animation_speed = 4
-        #event = { trigger_once = yes }
+    state = { name = "idle" animation = "idle" animation_speed = 1
+        start_event = { node = "inner_beam_1" particle = "matde_core_small_beam_effect" keep_particle = yes trigger_once = yes }
     }
 }
 
 entity = {
-    name = "va_arc_emitter_turret_windup_entity"
-
+    name = "voidark_core_light"
+    default_state = idle
+    state = { name = idle animation = idle animation_speed = 1
+        start_event = { node = turret_muzzle_02 particle = "matde_black_hole_effect" trigger_once = yes keep_particle = yes  }
+    }
+}
+entity = {
+    name = "voidark_lightning"
     default_state = "attack"
     get_state_from_parent = no
-    playback_rate = 0.2
-    state = {
-        name = "attack" looping = yes state_time = 10
-        event = { time = 0.0 use_parent_nodes = yes node = turret_muzzle_01 particle = "arc_emitter_muzzle_windup_effect" trigger_once = yes keep_particle = yes }
-    }
-}
-
-entity = {
-    name = "va_tachyon_lance_turret_windup_entity"
-
-    default_state = "attack"
-    get_state_from_parent = no
-    playback_rate = 0.2
     state = {
         name = "attack" looping = yes state_time = 0.8
-        event = { trigger_once = yes sound = { soundeffect = "tachyon_lance_windup" } }
-
-        event = { time = 0.0 use_parent_nodes = yes node = turret_muzzle_01 particle = "tachyon_lance_muzzle_windup_effect" trigger_once = yes keep_particle = yes }
+        event = { time = 0.0 use_parent_nodes = yes node = turret_muzzle_01 particle = "voidark_lightning" trigger_once = yes keep_particle = yes }
     }
 }
 
