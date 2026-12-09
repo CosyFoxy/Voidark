@@ -70,7 +70,7 @@
  voidark_mbrain_initializer_asteroid_8: "Oraculum Geometricum"
  voidark_mbrain_initializer_asteroid_9: "Furtiva Summa"
 
- mbrain_ambient: "Abandoned $matrioshka_brain_5$"
- voidark_mbrain_initializer_broken_mbrain_desc: "An abandoned, yet seemingly functional $matrioshka_brain_5$. It does not, however, appear to use its calculative powers for any purposes we may benefit from, making it effectively useless."
- voidark_mbrain_initializer_broken_mbrain_tt: "An elusive, yet abandoned $matrioshka_brain_5$."
+ mbrain_ambient: "Ruined $matrioshka_brain_5$"
+ voidark_mbrain_initializer_broken_mbrain_desc: "An abandoned, ruined $matrioshka_brain_5$. What caused it to become abandoned is unbeknownst to us."
+ voidark_mbrain_initializer_broken_mbrain_tt: "The remains of a former $matrioshka_brain_5$ around a $pc_black_hole$. It has ceased all function and lays in ruins. We can only speculate what caused it's demise. Perhaps we will find more information in this system."
 
