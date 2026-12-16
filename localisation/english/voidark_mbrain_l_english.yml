@@ -15,7 +15,7 @@
  current_mbrain_uplink_count_refinery:0 "Current ['building:building_giga_matrioshka_brain_uplink_refinery'] output: §G+[voidark_GetMbrainDelta]%§!"
  current_mbrain_uplink_count_sanctuary:0 "Current ['building:building_giga_matrioshka_brain_uplink_sanctuary'] output: §G+[voidark_GetMbrainDelta]%§!"
 
- sm_voidark_mbrain_stacking:0 "Matrioshka Core: Obscurus Cooling Aggregates"
+ sm_voidark_mbrain_stacking:0 "Fractal Obscurum Aggregate"
  sm_voidark_mbrain_stacking_desc:0 "Through the forbidden secrets we have acquired from the Locus Obscurus system, we were able to transfer the excess heat of the computational cores of our $district_xhk_worldark_mbrain_plural$ into energy to stabilize a shrinking black hole. This process effectively allows us to super-cool these computational units. This allows us to make use of the excess capacities our §H$district_xhk_worldark_mbrain_plural$§! provide.\n"
 
  stacking_uplinks:0 "Stacking Uplinks"
@@ -74,3 +74,56 @@
  voidark_mbrain_initializer_broken_mbrain_desc: "An abandoned, ruined $matrioshka_brain_5$. What caused it to become abandoned is unbeknownst to us."
  voidark_mbrain_initializer_broken_mbrain_tt: "The remains of a former $matrioshka_brain_5$ around a $pc_black_hole$. It has ceased all function and lays in ruins. We can only speculate what caused it's demise. Perhaps we will find more information in this system."
 
+ voidark_mbrain_title:0 "The Mystery of Locus Obscurus"
+ voidark_mbrain_desc:0 "A mysterious system with a ruined $matrioshka_brain_5$. What secrets will be discovered?"
+
+ voidark_mbrain_robot_core:0 "Obscurus Core Processor"
+ voidark_mbrain_robot_core_desc_short:0 "A processor core taken from one of the abandoned machines found on Calculatio Arcana."
+ voidark_mbrain_robot_core_desc_details:0 "The mechanical units found on the cryptic world of Calculatio Arcana appeared to make use of complex analytical algorithms for their ever-ongoing research tasks. Even after being removed from the casing of the mechanical unit, this processor core humms with esoteric energies as it continues its primary function: Calculate an answer of any question being asked of it.$NEW_LINE$With this processor, our [owner.GetResearcherPlural] are able to improve their capabilities drastically."
+
+ voidark_mbrain_precision_prism:0 "Obscurus Precision Prism"
+ voidark_mbrain_precision_prism_desc_short:0 "A prism found on Calculatio Arcana which was used to focus the energies used for experimental calculations."
+ voidark_mbrain_precision_prism_desc_details:0 "This crystal of obscure makeup takes incoming code from Calculatio Research units and bundles it with esoteric energies, focusing the combination of code and energy for further usage. This results in an incredibly efficient way to analyse large sets of data at a fraction of the energy cost we are used to, allowing research to require much less upkeep than prior."
+
+ VOIDARK_MBRAIN_ANALYSIS:0 "Fractal Calculations"
+ VOIDARK_MBRAIN_ANALYSIS_DESC:0 "With the knowledge discovered from Calculatio Arcana, we can now investigate the secret of the ruined Matrioshka Brain."
+
+ tech_voidark_mbrain_stacking_spinal:0 "Fractal Calculations: [[REDACTED]"
+ tech_voidark_mbrain_stacking_spinal_desc:0 "The fractal nature of the calculatory core of the Matrioshka Brain ruins at the center of Locus Obscurus may allow us to create infinitely replicating research algorithms."
+
+ voidark_mbrain_site:0 "Never-ending, Ever-silent."
+ voidark_mbrain_site_desc:0 "Our scans have identified that the planet named Calculatio Arcana is in fact an enormous, planetwide research computer system. It's energy signatures indicate that it is still operational, yet we have not received any signals which would suggest the system to be accessible. We should investigate."
+
+ voidark_mbrain.2:0 "REPLACE_ME"
+ voidark_mbrain.2.desc:0 "REPLACE_ME"
+ voidark_mbrain.2.a:0 "REPLACE_ME"
+ voidark_mbrain.2.b:0 "REPLACE_ME"
+ voidark_mbrain.2.b.tt:0 "REPLACE_ME"
+
+ voidark_mbrain.3:0 "REPLACE_ME"
+ voidark_mbrain.3.desc:0 "REPLACE_ME"
+ voidark_mbrain.3.a:0 "REPLACE_ME"
+
+ voidark_mbrain.4:0 "REPLACE_ME"
+ voidark_mbrain.4.desc:0 "REPLACE_ME"
+ voidark_mbrain.4.a:0 "REPLACE_ME"
+
+ voidark_mbrain.5:0 "REPLACE_ME"
+ voidark_mbrain.5.desc:0 "REPLACE_ME"
+ voidark_mbrain.5.a:0 "REPLACE_ME"
+ voidark_mbrain.5.b:0 "REPLACE_ME"
+
+ voidark_mbrain.6:0 "REPLACE_ME"
+ voidark_mbrain.6.desc:0 "REPLACE_ME"
+ voidark_mbrain.6.a:0 "REPLACE_ME"
+ voidark_mbrain.6.b:0 "REPLACE_ME"
+
+ voidark_mbrain.7:0 "REPLACE_ME"
+ voidark_mbrain.7.desc_leave:0 "REPLACE_ME"
+ voidark_mbrain.7.desc_take:0 "REPLACE_ME"
+ voidark_mbrain.7.a:0 "REPLACE_ME"
+ voidark_mbrain.7.b:0 "REPLACE_ME"
+
+ voidark_mbrain.8:0 "REPLACE_ME"
+ voidark_mbrain.8.desc:0 "REPLACE_ME"
+ voidark_mbrain.8.a:0 "REPLACE_ME"

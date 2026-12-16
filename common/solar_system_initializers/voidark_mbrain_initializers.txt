@@ -1,25 +1,7 @@
 voidark_mbrain_initializer = {
     name = "voidark_mbrain_initializer"
     class = "sc_black_hole"
-    usage = misc_system_init
     flags = { voidark_mbrain_system crisis_spawn_exclude empire_home_system }
-    usage_odds = {
-        base = @spawn_system_max
-        modifier = {
-            factor = 0
-            OR = {
-                count_country = {
-                    limit = {
-                        xhk_has_worldark_origin = yes
-                    }
-                    count = 0
-                }
-                has_global_flag = matrioshka_brain_disabled
-            }
-        }
-    }
-    spawn_chance = 100
-    max_instances = 1
     prevent_anomalies = yes
 
     #Star
@@ -30,6 +12,7 @@ voidark_mbrain_initializer = {
         init_effect = {
             prevent_anomaly = yes
             clear_deposits = yes
+            save_global_event_target_as = voidark_mbrain_ruins
             create_ambient_object = {
                 type = "mbrain_ambient"
                 scale = 0.75
@@ -76,7 +59,7 @@ voidark_mbrain_initializer = {
         init_effect = {
             prevent_anomaly = yes
             clear_deposits = yes
-            save_event_target_as = voidark_mbrain_initializer_planet_1
+            set_planet_flag = voidark_mbrain_data_planet
             create_ambient_object = {
                 type = dyson_gun_stage_1_impact
                 scale = 0.5

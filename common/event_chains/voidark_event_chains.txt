@@ -9,3 +9,9 @@ voidark_vault_integration = {
     picture = GFX_evt_megastructure_construction
     situation_log_category = xhk_worldark_situation_category
 }
+
+voidark_mbrain = {
+    icon = "gfx/interface/icons/situation_log/categories/category_priority.dds"
+    picture = GFX_evt_situation_the_seal
+    situation_log_category = priority
+}

@@ -1,22 +1,392 @@
-# namespace = voidark_mbrain
-#
-# # Scope = Ship
-# # From = System
-# # FromFrom = Country
-# ship_event = {
-#     id = voidark_mbrain.1
-#     is_triggered_only = yes
-#     hide_window = yes
-#
-#     trigger = {
-#         xhk_is_worldark_ship = yes
-#         owner? = {
-#             xhk_has_worldark_origin = yes
-#             NOT = { has_country_flag = voidark_visited_mbrain_system }
-#         }
-#         NOT = { has_global_flag = matrioshka_brain_disabled }
-#         from = {
-#             has_star_flag = voidark_mbrain_system
-#         }
-#     }
-# }
+namespace = voidark_mbrain
+
+country_event = {
+    id = voidark_mbrain.0
+    is_triggered_only = yes
+    fire_only_once = yes
+    hide_window = yes
+    trigger = {
+        xhk_has_worldark_origin = yes
+        is_ai = no
+    }
+
+    immediate = {
+        country_event = {
+            id  = voidark_mbrain.1
+            days = 1
+        }
+    }
+}
+
+country_event = {
+    id = voidark_mbrain.1
+    is_triggered_only = yes
+    hide_window = yes
+    trigger = {
+        xhk_has_worldark_origin = yes
+        is_ai = no
+        NOT = { has_global_flag = matrioshka_brain_disabled }
+        NOT = { has_global_flag = voidark_mbrain_system_spawned }
+    }
+
+    immediate = {
+        voidark_spawn_mbrain_system = yes
+        set_global_flag = voidark_mbrain_system_spawned
+    }
+}
+
+
+# Triggers event when each country first sends a ship into the system (once per country)
+# Scope = Ship
+# From = System
+# FromFrom = Country
+ship_event = {
+    id = voidark_mbrain.2
+    is_triggered_only = yes
+    trackable = yes
+    title = "voidark_mbrain.2"
+    desc = "voidark_mbrain.2.desc"
+    picture = GFX_evt_arkship_in_transit
+    location = from
+
+    trigger = {
+        owner? = {
+            xhk_has_worldark_origin = yes
+            is_ai = no
+            NOT = { has_global_flag = matrioshka_brain_disabled }
+            NOT = { has_country_flag = voidark_visited_mbrain_system }
+            NOT = { has_event_chain = voidark_mbrain }
+        }
+        from = {
+            has_star_flag = voidark_mbrain_system
+        }
+    }
+
+    immediate = {
+        owner? = {
+            set_country_flag = voidark_visited_mbrain_system
+            save_event_target_as = voidark_country
+        }
+    }
+
+    option = {
+        name = "voidark_mbrain.2.a"
+        begin_event_chain = {
+            event_chain = voidark_mbrain
+            target = event_target:voidark_country
+        }
+        event_target:voidark_country = {
+            country_event = {
+                id = voidark_mbrain.3
+                days = 5
+            }
+        }
+    }
+
+    option = {
+        name = "voidark_mbrain.2.b"
+        custom_tooltip = voidark_mbrain.2.b.tt
+        hidden_effect = {
+            owner? = {
+                set_country_flag = voidark_ignored_mbrain_system
+            }
+        }
+    }
+}
+
+country_event = {
+    id = voidark_mbrain.3
+    is_triggered_only = yes
+    title = voidark_mbrain.3
+    desc = voidark_mbrain.3.desc
+    picture = GFX_evt_situation_the_seal
+
+    trigger = {
+        xhk_has_worldark_origin = yes
+        has_event_chain = voidark_mbrain
+    }
+
+    option = {
+        name = voidark_mbrain.3.a
+        hide_option_if_not_allowed = yes
+        trigger = {
+            has_technology = giga_tech_nomad_matrioshka_brain
+        }
+        hidden_effect = {
+            random_system = {
+                limit = { has_star_flag = voidark_mbrain_system }
+                random_system_planet = {
+                    limit = { has_planet_flag = voidark_mbrain_data_planet }
+                    create_archaeological_site = voidark_mbrain_site
+                }
+            }
+        }
+    }
+}
+
+#ARCHAEOLOGICAL SITE EVENTS
+
+fleet_event = {
+    id = voidark_mbrain.4
+    is_triggered_only = yes
+    location = from
+    show_sound = event_dig_site
+    archaeology = yes
+
+    title = voidark_mbrain.4
+    desc = voidark_mbrain.4.desc
+    picture = GFX_evt_ai_planet
+
+    immediate = {
+        from = { set_site_progress_locked = yes }
+    }
+
+    option = {
+        name = voidark_mbrain.4.a
+        owner = {
+            small_artifact_reward = yes
+            add_monthly_resource_mult = {
+                resource = engineering_research
+                value = @tier2materialreward
+                min = @tier2materialmin
+                max = @tier2materialmax
+            }
+        }
+    }
+
+    after = {
+        from = { set_site_progress_locked = no }
+    }
+}
+
+fleet_event = {
+    id = voidark_mbrain.5
+    is_triggered_only = yes
+    location = from
+    show_sound = event_dig_site
+    archaeology = yes
+
+    title = voidark_mbrain.5
+    desc = voidark_mbrain.5.desc
+    picture = GFX_evt_astral_rift_corridors
+
+    immediate = {
+        from = { set_site_progress_locked = yes }
+    }
+
+    option = {
+        name = voidark_mbrain.5.a
+        owner = {
+            small_artifact_reward = yes
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = @tier2materialreward
+                min = @tier2materialmin
+                max = @tier2materialmax
+            }
+            set_country_flag = voidark_mbrain_5_left
+        }
+    }
+
+    option = {
+        name = voidark_mbrain.5.b
+        owner = {
+            small_artifact_reward = yes
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = @tier2materialreward
+                min = @tier2materialmin
+                max = @tier2materialmax
+            }
+            set_country_flag = voidark_mbrain_5_right
+        }
+    }
+
+    after = {
+        from = { set_site_progress_locked = no }
+    }
+}
+
+fleet_event = {
+    id = voidark_mbrain.6
+    is_triggered_only = yes
+    location = from
+    show_sound = event_dig_site
+    archaeology = yes
+
+    title = voidark_mbrain.6
+    desc = voidark_mbrain.6.desc
+    picture = GFX_evt_lost_makers_analyze
+
+    immediate = {
+        from = { set_site_progress_locked = yes }
+    }
+
+    option = {
+        name = voidark_mbrain.6.a
+        owner = {
+            small_artifact_reward = yes
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = @tier2materialreward
+                min = @tier2materialmin
+                max = @tier2materialmax
+            }
+            set_country_flag = voidark_mbrain_6_leave
+        }
+    }
+
+    option = {
+        name = voidark_mbrain.6.b
+        owner = {
+            small_artifact_reward = yes
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = @tier2materialreward
+                min = @tier2materialmin
+                max = @tier2materialmax
+            }
+            set_country_flag = voidark_mbrain_6_take
+            if = {
+                limit = { has_country_flag = voidark_mbrain_5_left }
+                give_specimen = {
+                    key = voidark_mbrain_robot_core
+                }
+            }
+            else_if = {
+                limit = { has_country_flag = voidark_mbrain_5_right }
+                give_specimen = {
+                    key = voidark_mbrain_precision_prism
+                }
+            }
+        }
+        icon = {
+            icon = GFX_text_specimen_obtained
+            text = treasure_trove_specimen_tt
+        }
+    }
+
+    after = {
+        from = { set_site_progress_locked = no }
+    }
+}
+
+fleet_event = {
+    id = voidark_mbrain.7
+    is_triggered_only = yes
+    location = from
+    show_sound = event_dig_site
+    archaeology = yes
+
+    title = voidark_mbrain.7
+    desc = {
+        trigger = {
+            owner? = { has_country_flag = voidark_mbrain_6_leave }
+        }
+        text = voidark_mbrain.7.desc_leave
+    }
+    desc = {
+        trigger = {
+            owner? = { has_country_flag = voidark_mbrain_6_take }
+        }
+        text = voidark_mbrain.7.desc_take
+    }
+    picture = GFX_evt_lost_makers_code
+
+    immediate = {
+        from = { set_site_progress_locked = yes }
+    }
+
+    option = {
+        name = voidark_mbrain.7.a
+        hide_option_if_not_allowed = yes
+        trigger = {
+            owner? = {
+                has_country_flag = voidark_mbrain_6_take
+            }
+        }
+        owner = {
+            large_artifact_reward = yes
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = @tier3materialreward
+                min = @tier3materialmin
+                max = @tier3materialmax
+            }
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = @tier3materialreward
+                min = @tier3materialmin
+                max = @tier3materialmax
+            }
+            add_monthly_resource_mult = {
+                resource = engineering_research
+                value = @tier3materialreward
+                min = @tier3materialmin
+                max = @tier3materialmax
+            }
+        }
+    }
+
+    option = {
+        name = voidark_mbrain.7.b
+        trigger = {
+            owner? = {
+                has_country_flag = voidark_mbrain_6_leave
+            }
+        }
+        hide_option_if_not_allowed = yes
+        owner = {
+            large_artifact_reward = yes
+            add_monthly_resource_mult = {
+                resource = physics_research
+                value = @tier3materialreward
+                min = @tier3materialmin
+                max = @tier3materialmax
+            }
+            add_monthly_resource_mult = {
+                resource = society_research
+                value = @tier3materialreward
+                min = @tier3materialmin
+                max = @tier3materialmax
+            }
+            add_monthly_resource_mult = {
+                resource = engineering_research
+                value = @tier3materialreward
+                min = @tier3materialmin
+                max = @tier3materialmax
+            }
+            enable_special_project = {
+                name = VOIDARK_MBRAIN_ANALYSIS
+                location = event_target:voidark_mbrain_ruins
+                owner = this
+            }
+        }
+    }
+
+    after = {
+        from = { set_site_progress_locked = no }
+    }
+}
+
+country_event = {
+    id = voidark_mbrain.8
+    is_triggered_only = yes
+    title = voidark_mbrain.8
+    desc = voidark_mbrain.8.desc
+    picture = GFX_evt_cosmogenesis_crisis
+
+    immediate = {
+        end_event_chain = voidark_mbrain
+    }
+
+    option = {
+        name = voidark_mbrain.8.a
+        tooltip = {
+            add_research_option = tech_voidark_mbrain_stacking_spinal
+        }
+        hidden_effect = {
+            add_research_option = tech_voidark_mbrain_stacking_spinal
+        }
+    }
+}
