@@ -98,7 +98,18 @@ country_event = {
     id = voidark_mbrain.3
     is_triggered_only = yes
     title = voidark_mbrain.3
-    desc = voidark_mbrain.3.desc
+    desc = {
+        trigger = {
+            has_technology = giga_tech_nomad_matrioshka_brain
+        }
+        text = voidark_mbrain.3.desc.b
+    }
+    desc = {
+        trigger = {
+            NOT = { has_technology = giga_tech_nomad_matrioshka_brain }
+        }
+        text = voidark_mbrain.3.desc.a
+    }
     picture = GFX_evt_situation_the_seal
 
     trigger = {
