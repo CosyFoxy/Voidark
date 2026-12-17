@@ -271,10 +271,6 @@ fleet_event = {
                 }
             }
         }
-        icon = {
-            icon = GFX_text_specimen_obtained
-            text = treasure_trove_specimen_tt
-        }
     }
 
     after = {

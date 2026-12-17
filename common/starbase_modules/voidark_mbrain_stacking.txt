@@ -12,6 +12,7 @@ voidark_mbrain_stacking = {
         xhk_is_worldark_starbase = yes
         owner? = {
             has_technology = tech_voidark_mbrain_stacking_spinal
+            has_country_flag = voidark_can_research_mbrain_stacking
         }
     }
     show_in_tech = tech_voidark_mbrain_stacking_spinal

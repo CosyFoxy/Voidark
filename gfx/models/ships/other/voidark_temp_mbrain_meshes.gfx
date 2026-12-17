@@ -1,0 +1,7 @@
+objectTypes = {
+    pdxmesh = {
+        name = "matrioshka_brain_ruined_mesh"
+        file = "gfx/models/ships/other/matrioshka_ruined.mesh"
+        scale = 1.0
+    }
+}

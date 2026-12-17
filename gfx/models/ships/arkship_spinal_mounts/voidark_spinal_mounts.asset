@@ -1,8 +1,9 @@
 entity = {
     name = "voidark_mbrain_spinal_mount_01_entity"
-    scale = 2.4
+    scale = 3
     game_data = {
         emissive_recolor_crunch = 3
+        bloom_factor = 3
     }
     locator = { name = spinal_base position = { 0 0 0 } }
     attach = { spinal_base = arkship_giga_nomad_matrioshka_brain_01_entity }
