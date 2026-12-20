@@ -233,7 +233,12 @@ has_concluded_phanon_crisis = {
                     has_event_chain = acot_phanon_event_chain
                 }
             }
-            NOT = { has_global_flag = acot_phanon_retaliation_crisis_initiated }
+            owner? = {
+                OR = {
+                    is_same_value = event_target:voidark_normal_country
+                    is_same_value = event_target:voidark_rival_country
+                }
+            }
         }
         owner? = {
             has_country_flag = voidark_rival_test_flag
@@ -483,6 +488,72 @@ has_voidark_ordnance_zone = {
             has_zone = { zone = zone_voidark_$TIER$_ordinance_missile }
             has_zone = { zone = zone_voidark_$TIER$_ordinance_strike_craft}
             has_zone = { zone = zone_voidark_$TIER$_ordinance_full_batteries }
+        }
+    }
+}
+
+has_any_mbrain_uplink = {
+    colony? = {
+        OR = {
+            has_active_building = building_giga_matrioshka_brain_uplink
+            has_active_building = building_giga_matrioshka_brain_uplink_amalgamation
+            has_active_building = building_giga_matrioshka_brain_uplink_anti_deviancy
+            has_active_building = building_giga_matrioshka_brain_uplink_diplomacy
+            has_active_building = building_giga_matrioshka_brain_uplink_entertainment
+            has_active_building = building_giga_matrioshka_brain_uplink_factory
+            has_active_building = building_giga_matrioshka_brain_uplink_foundry
+            has_active_building = building_giga_matrioshka_brain_uplink_hell
+            has_active_building = building_giga_matrioshka_brain_uplink_livestock
+            has_active_building = building_giga_matrioshka_brain_uplink_refinery
+            has_active_building = building_giga_matrioshka_brain_uplink_research
+            has_active_building = building_giga_matrioshka_brain_uplink_robot
+            has_active_building = building_giga_matrioshka_brain_uplink_sanctuary
+            has_active_building = building_giga_matrioshka_brain_uplink_training
+            has_active_building = building_giga_matrioshka_brain_uplink_unity
+            has_active_building = building_giga_matrioshka_brain_uplink_virtual
+        }
+    }
+}
+
+has_extra_uplink_capacity = {
+    colony? = {
+        AND = {
+            has_any_mbrain_uplink = yes
+            check_variable_arithmetic = {
+                which = value:voidark_mbrain_delta_per_uplink
+                value > 0
+            }
+        }
+    }
+}
+
+is_allowed_for_mbrain_spawn = {
+    optimize_memory
+    hyperlane_eligible = yes
+    NOR = {
+        has_star_flag = empire_home_system
+        has_star_flag = empire_cluster
+        space_owner? = { is_fallen_empire = yes } # is_fe_cluster = yes
+        has_star_flag = marauder_system
+
+        #MEM
+        has_star_flag = mem_severance_relic_system #Severance
+        has_star_flag = mem_vestigial_wormhole_system #Scylla
+
+
+        any_system = {
+            distance = {
+                source = this
+                min_jumps  = 1
+                max_jumps = 3
+                use_bypasses = no
+            }
+            OR = {
+                has_star_flag = empire_home_system
+                has_star_flag = empire_cluster
+                space_owner? = { is_fallen_empire = yes } # is_fe_cluster = yes
+                has_star_flag = marauder_system
+            }
         }
     }
 }

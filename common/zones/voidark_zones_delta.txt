@@ -1651,7 +1651,7 @@ zone_voidark_delta_amenities_dystopian = {
 
     inline_script = {
         script = voidark/jobs/jobs_add/voidark_politician_jobs_reduce
-        AMOUNT = -25
+        AMOUNT = -150
     }
 
     swap_type = district_voidark_delta_amenities_dystopian
@@ -2562,13 +2562,13 @@ zone_voidark_delta_mbrain = {
         TECHNOLOGY = "tech_voidark_delta"
     }
     inline_script = voidark/zones/mbrain/mbrain_consistents
-
     # floor(num districts / 8)
     triggered_country_modifier = {
         potential = { always = yes }
         building_giga_matrioshka_brain_uplink_country_max = 1
         multiplier = value:xhk_worldark_mbrain_uplinks
     }
+
 
     swap_type = district_voidark_delta_mbrain
     swap_type_weight = 5

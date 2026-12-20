@@ -15,3 +15,13 @@ defined_text = {
     name = voidark_GetStorageSEMax
     value = value:voidark_storage_sr_se_display
 }
+
+defined_text = {
+    name = voidark_GetMbrain_surplus
+    value = value:voidark_mbrain_delta
+}
+
+defined_text = {
+    name = voidark_GetMbrainDelta
+    value = value:voidark_mbrain_delta_per_uplink_display
+}

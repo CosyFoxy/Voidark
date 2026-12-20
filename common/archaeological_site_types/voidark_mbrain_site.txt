@@ -1,0 +1,44 @@
+###
+
+voidark_mbrain_site = {
+    picture = GFX_evt_ai_planet
+    desc = voidark_mbrain_site_desc
+    weight = 0
+    max_instances = 1
+    situation_log_category = priority
+    visible = {
+        xhk_has_worldark_origin = yes
+        default_site_visible_trigger = yes
+    }
+    allow = {
+        owner? = { xhk_has_worldark_origin = yes }
+        exists = leader
+        leader = { leader_class = scientist }
+    }
+    on_roll_failed = {
+        from = {
+            standard_archaeological_site_on_roll_failed = { RANDOM_EVENTS = no_events }
+        }
+    }
+    stages = 4
+    stage = {
+        difficulty = 1
+        icon = GFX_archaeology_runes_A1
+        event = voidark_mbrain.4
+    }
+    stage = {
+        difficulty = 2
+        icon = GFX_archaeology_runes_A2
+        event = voidark_mbrain.5
+    }
+    stage = {
+        difficulty = 3
+        icon = GFX_archaeology_runes_A3
+        event = voidark_mbrain.6
+    }
+    stage = {
+        difficulty = 4
+        icon = GFX_archaeology_runes_A4
+        event = voidark_mbrain.7
+    }
+}

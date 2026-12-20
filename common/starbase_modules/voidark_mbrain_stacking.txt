@@ -1,0 +1,55 @@
+voidark_mbrain_stacking = {
+    icon = GFX_voidark_mbrain_spinal
+    section = VOIDARK_CORESPINAL_MBRAIN
+    construction_days = 1
+    starbase_type = arkship
+    category = sm_corespinal_cat
+    starbase_limit = {
+        base = 1
+    }
+
+    potential = {
+        xhk_is_worldark_starbase = yes
+        owner? = {
+            has_technology = tech_voidark_mbrain_stacking_spinal
+            has_country_flag = voidark_can_research_mbrain_stacking
+        }
+    }
+    show_in_tech = tech_voidark_mbrain_stacking_spinal
+    show_tech_unlock_if = { xhk_has_worldark_origin = yes }
+    possible = { xhk_is_worldark_starbase = yes }
+    fits_on_slots = { spinal_mount_7 }
+    resources = {
+        category = starbase_arkship_upgrades
+        cost = {
+            alloys = @[arkship_cost_alloys_5000 * 6]
+            energy = @[arkship_stellar_ignition_energy_cost*7]
+            unity = @[arkship_cost_unity_500 * 3]
+            influence = 200
+        }
+        upkeep = {
+            energy = 200
+            exotic_gases = 20
+            volatile_motes = 20
+            rare_crystals = 20
+        }
+    }
+
+    inline_script = voidark/zones/mbrain/mbrain_uplinks_stacking
+
+    triggered_planet_modifier = {
+        potential = {
+            owner.capital_scope = {
+                has_extra_uplink_capacity = no
+            }
+        }
+        custom_tooltip = voidark_mbrain_core_spinal_hint
+        show_only_custom_tooltip = no
+    }
+
+    custom_tooltip_with_modifiers = voidark_mbrain_core_spinal_tt
+
+    ai_weight = {
+        weight = 100
+    }
+}

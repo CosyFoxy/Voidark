@@ -1,0 +1,251 @@
+@production_mult = 0.5
+@upkeep_mult = 0.25
+@basic_upkeep = 0.5
+@research_upkeep = 0.225
+@rare_upkeep = 0.15
+
+#research
+voidark_mbrain_uplink_research_regular = {
+    planet_researchers_produces_mult = @production_mult
+    planet_researchers_upkeep_mult = @upkeep_mult
+    planet_researchers_energy_upkeep_add = @basic_upkeep
+    planet_researchers_exotic_gases_upkeep_add = @rare_upkeep
+    job_biologist_add = @[750/3]
+    job_physicist_add = @[750/3]
+    job_engineer_add = @[750/3]
+}
+
+voidark_mbrain_uplink_research_gestalt = {
+    planet_researchers_produces_mult = @production_mult
+    planet_researchers_upkeep_mult = @upkeep_mult
+    planet_researchers_energy_upkeep_add = @basic_upkeep
+    planet_researchers_exotic_gases_upkeep_add = @rare_upkeep
+    job_calculator_biologist_add = @[750/3]
+    job_calculator_physicist_add = @[750/3]
+    job_calculator_engineer_add = @[750/3]
+}
+
+#unity
+voidark_mbrain_uplink_unity_regular = {
+    planet_bureaucrats_produces_mult = @production_mult
+    planet_bureaucrats_upkeep_mult = @upkeep_mult
+    planet_bureaucrats_energy_upkeep_add = @basic_upkeep
+    planet_bureaucrats_society_research_upkeep_add = @research_upkeep
+    job_bureaucrat_add = 800
+}
+voidark_mbrain_uplink_unity_gestalt = {
+    planet_bureaucrats_produces_mult = @production_mult
+    planet_bureaucrats_upkeep_mult = @upkeep_mult
+    planet_bureaucrats_energy_upkeep_add = @basic_upkeep
+    planet_bureaucrats_society_research_upkeep_add = @research_upkeep
+    job_coordinator_add = 800
+}
+
+#sanctuary
+voidark_mbrain_uplink_sanctuary = {
+    job_bio_trophy_add = 5000
+    pop_bio_trophy_bonus_workforce_mult = 0.25
+    planet_bio_trophies_energy_upkeep_add = 3
+}
+
+#entertainment
+voidark_mbrain_uplink_entertainment_regular = {
+    planet_civilians_unity_produces_add = 0.25
+    planet_civilians_energy_upkeep_add = 0.25
+    planet_entertainers_unity_produces_add = 1
+    planet_entertainers_energy_upkeep_add = 1
+    pop_amenities_usage_mult = -0.2
+    job_entertainer_add = 400
+    job_giga_media_coordinator_add = 400
+}
+voidark_mbrain_uplink_entertainment_servitor = {
+    job_giga_media_coordination_drone_add = 800
+    planet_bio_trophies_society_research_produces_add = 0.25
+    planet_stability_add = 2
+}
+
+#training
+voidark_mbrain_uplink_training = {
+    command_limit_add = 50
+    giga_soldier_jobs_bonus_workforce_mult = 0.5
+    planet_soldiers_alloys_upkeep_add = @rare_upkeep
+    planet_soldiers_volatile_motes_upkeep_add = @rare_upkeep
+}
+voidark_mbrain_uplink_training_regular = {
+    command_limit_add = 50
+    giga_soldier_jobs_bonus_workforce_mult = 0.5
+    planet_soldiers_alloys_upkeep_add = @rare_upkeep
+    planet_soldiers_volatile_motes_upkeep_add = @rare_upkeep
+    job_giga_virtual_training_coordinator_add = 400
+    job_soldier_add = 400
+}
+voidark_mbrain_uplink_training_penal = {
+    command_limit_add = 50
+    giga_soldier_jobs_bonus_workforce_mult = 0.5
+    planet_soldiers_alloys_upkeep_add = @rare_upkeep
+    planet_soldiers_volatile_motes_upkeep_add = @rare_upkeep
+    job_giga_virtual_training_coordinator_add = 400
+    job_battle_thrall_add = 400
+}
+voidark_mbrain_uplink_training_gestalt = {
+    command_limit_add = 50
+    giga_soldier_jobs_bonus_workforce_mult = 0.5
+    planet_soldiers_alloys_upkeep_add = @rare_upkeep
+    planet_soldiers_volatile_motes_upkeep_add = @rare_upkeep
+    job_warrior_drone_add = 400
+    job_giga_virtual_training_coordination_drone_add = 400
+}
+
+#diplomacy
+voidark_mbrain_uplink_diplomacy_regular = {
+    job_giga_virtual_diplomat_add = 800
+}
+voidark_mbrain_uplink_diplomacy_gestalt = {
+    job_giga_virtual_diplomat_drone_add = 800
+}
+voidark_mbrain_uplink_diplomacy_servitor = {
+    job_giga_virtual_diplomat_servitor_add = 800
+}
+
+#hell
+voidark_mbrain_uplink_hell = {
+    job_giga_virtual_hell_inmate_add = 2000
+}
+
+#livestock
+voidark_mbrain_uplink_livestock_1 = {
+    livestock_jobs_bonus_workforce_mult = 0.5
+    planet_jobs_energy_upkeep_mult = -0.05
+    planet_pops_energy_upkeep_mult = -0.05
+}
+voidark_mbrain_uplink_livestock_2 = {
+    planet_jobs_energy_upkeep_mult = -0.005
+    planet_pops_energy_upkeep_mult = -0.005
+}
+
+#amalgamation
+voidark_mbrain_uplink_amalgamation_1 = {
+    pop_organic_battery_bonus_workforce_mult = 0.5
+    planet_jobs_energy_upkeep_mult = -0.05
+    planet_pops_energy_upkeep_mult = -0.05
+}
+voidark_mbrain_uplink_amalgamation_2 = {
+    planet_jobs_energy_upkeep_mult = -0.005
+    planet_pops_energy_upkeep_mult = -0.005
+
+}
+
+#foundry
+voidark_mbrain_uplink_foundry_regular = {
+    planet_metallurgists_produces_mult = @production_mult
+    planet_metallurgists_upkeep_mult = @upkeep_mult
+    planet_metallurgists_energy_upkeep_add = @basic_upkeep
+    planet_metallurgists_engineering_research_upkeep_add = @research_upkeep
+    job_foundry_add = 800
+}
+voidark_mbrain_uplink_foundry_gestalt = {
+    planet_metallurgists_produces_mult = @production_mult
+    planet_metallurgists_upkeep_mult = @upkeep_mult
+    planet_metallurgists_energy_upkeep_add = @basic_upkeep
+    planet_metallurgists_engineering_research_upkeep_add = @research_upkeep
+    job_fabricator_add = 800
+}
+
+#factory
+voidark_mbrain_uplink_factory_regular = {
+    planet_artisans_produces_mult = @production_mult
+    planet_artisans_upkeep_mult = @upkeep_mult
+    planet_artisans_energy_upkeep_add = @basic_upkeep
+    planet_artisans_physics_research_upkeep_add = @research_upkeep
+    job_artisan_add = 800
+}
+voidark_mbrain_uplink_factory_gestalt = {
+    planet_artisans_produces_mult = @production_mult
+    planet_artisans_upkeep_mult = @upkeep_mult
+    planet_artisans_energy_upkeep_add = @basic_upkeep
+    planet_artisans_physics_research_upkeep_add = @research_upkeep
+    job_artisan_drone_add = 800
+}
+
+#refinery
+voidark_mbrain_uplink_refinery_regular = {
+    planet_chemists_produces_mult = @production_mult
+    planet_chemists_upkeep_mult = @upkeep_mult
+    planet_chemists_energy_upkeep_add = @basic_upkeep
+    planet_chemists_physics_research_upkeep_add = @research_upkeep
+    job_chemist_add = 300
+    planet_refiners_produces_mult = @production_mult
+    planet_refiners_upkeep_mult = @upkeep_mult
+    planet_refiners_energy_upkeep_add = @basic_upkeep
+    planet_refiners_society_research_upkeep_add = @research_upkeep
+    job_gas_refiner_add = 300
+    planet_translucers_produces_mult = @production_mult
+    planet_translucers_upkeep_mult = @upkeep_mult
+    planet_translucers_energy_upkeep_add = @basic_upkeep
+    planet_translucers_engineering_research_upkeep_add = @research_upkeep
+    job_translucer_add = 300
+}
+voidark_mbrain_uplink_refinery_gestalt = {
+    planet_chemists_produces_mult = @production_mult
+    planet_chemists_upkeep_mult = @upkeep_mult
+    planet_chemists_energy_upkeep_add = @basic_upkeep
+    planet_chemists_physics_research_upkeep_add = @research_upkeep
+    job_chemist_drone_add = 300
+    planet_refiners_produces_mult = @production_mult
+    planet_refiners_upkeep_mult = @upkeep_mult
+    planet_refiners_energy_upkeep_add = @basic_upkeep
+    planet_refiners_society_research_upkeep_add = @research_upkeep
+    job_gas_refiner_drone_add = 300
+    planet_translucers_produces_mult = @production_mult
+    planet_translucers_upkeep_mult = @upkeep_mult
+    planet_translucers_energy_upkeep_add = @basic_upkeep
+    planet_translucers_engineering_research_upkeep_add = @research_upkeep
+    job_translucer_drone_add = 300
+}
+
+#antideviancy
+voidark_mbrain_uplink_anti_deviancy = {
+    enforcer_jobs_bonus_workforce_mult = 0.5
+    planet_jobs_produces_mult = 0.1
+    job_patrol_drone_add = 800
+}
+
+#robot
+voidark_mbrain_uplink_robot_regular = {
+    robotic_worker_pop_bonus_workforce_mult = 0.1
+    robotic_specialist_pop_bonus_workforce_mult = 0.05
+    pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+    pop_robot_worker_happiness = -0.2
+    pop_robot_specialist_happiness = -0.1
+}
+voidark_mbrain_uplink_robot_regular_ai = {
+    robotic_slave_pop_bonus_workforce_mult = 0.2
+    pop_category_slave_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_robot_slave_happiness = -0.1
+}
+voidark_mbrain_uplink_robot_regular_servitude = {
+    robotic_worker_pop_bonus_workforce_mult = 0.1
+    robotic_specialist_pop_bonus_workforce_mult = 0.05
+    pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+    pop_robot_worker_happiness = -0.2
+    pop_robot_specialist_happiness = -0.1
+}
+voidark_mbrain_uplink_robot_regular_outlawed = {
+    robotic_worker_pop_bonus_workforce_mult = 0.2
+    robotic_specialist_pop_bonus_workforce_mult = 0.1
+    pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+    pop_robot_worker_happiness = -0.4
+    pop_robot_specialist_happiness = -0.3
+}
+voidark_mbrain_uplink_robot_gestalt = {
+    robotic_worker_pop_bonus_workforce_mult = 0.2
+    pop_category_workers_robotic_energy_upkeep_add = @basic_upkeep
+}
+
+voidark_mbrain_uplink_virtual = {
+    giga_virtual_colony_efficiency = 0.3
+    planet_pops_energy_upkeep_mult = 0.5
+}

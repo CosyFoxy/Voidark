@@ -314,7 +314,7 @@ tech_dm_habitat = {
             factor = 0
             NOR = {
                 has_country_flag = ascended_empire                # Player ascended Dawn of Ascension style
-                any_owned_planet = {
+                any_owned_colony = {
                     is_aot_habitat = yes
                 }
                 any_neighbor_country = {

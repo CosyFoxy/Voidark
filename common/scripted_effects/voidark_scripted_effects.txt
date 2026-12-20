@@ -167,3 +167,32 @@ voidark_give_phanon_research_options = {
         phanon_type_b_tech_gift = yes
     }
 }
+
+voidark_spawn_mbrain_system = {
+    optimize_memory
+    if = {
+        limit = {
+            NOT = { any_system = { has_star_flag = voidark_mbrain_system } }
+            NOT = { has_global_flag = matrioshka_brain_disabled }
+            NOT = { has_country_flag = voidark_visited_mbrain_system }
+        }
+        random_system = {
+            limit = {
+                is_allowed_for_mbrain_spawn = yes
+            }
+            spawn_system = {
+                initializer = "voidark_mbrain_initializer"
+                hyperlane = yes
+            }
+        }
+        last_created_system = {
+            if = {
+                limit = {
+                    NOT = { has_star_flag = voidark_mbrain_system }
+                }
+                set_star_flag = voidark_mbrain_system
+            }
+            giga_fe_add_paluush_lanes = yes
+        }
+    }
+}

@@ -2,6 +2,7 @@ on_game_start_country = {
     events = {
         voidark.0
         voidark_vault_invasion.99
+        voidark_mbrain.0
     }
 }
 
@@ -29,4 +30,9 @@ on_yearly_pulse_country = {
     }
 }
 
+on_entering_system_first_time = {
+    events = {
+        voidark_mbrain.2
+    }
+}
 

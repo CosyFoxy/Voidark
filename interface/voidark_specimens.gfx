@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_specimen_mbrain_robot_core"
+        texturefile = "gfx/interface/icons/specimens/voidark_mbrain_robot_core.dds"
+    }
+    spriteType = {
+        name = "GFX_specimen_mbrain_precision_prism"
+        texturefile = "gfx/interface/icons/specimens/voidark_mbrain_precision_prism.dds"
+    }
+}

@@ -75,7 +75,6 @@ country_event = {
         owner? = {
             any_owned_colony = {
                 is_planet_class = pc_acot_pmc_vault
-                has_carrier_flag = acot_vault_floor_four_cleared
             }
         }
     }

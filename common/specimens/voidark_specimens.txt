@@ -1,0 +1,27 @@
+#MBRAIN SPECIMEN
+
+voidark_mbrain_robot_core = {
+    icon = "GFX_specimen_mbrain_robot_core"
+    type = historical_item
+    inline_script = {
+        script = grand_archive/set_specimen_rarity
+        RARITY = exceptional
+    }
+    triggered_country_modifier = {
+        mult = value:historical_item_specimens_modifiers_mult
+        planet_researchers_produces_mult = 0.03
+    }
+}
+
+voidark_mbrain_precision_prism = {
+    icon = "GFX_specimen_mbrain_precision_prism"
+    type = historical_item
+    inline_script = {
+        script = grand_archive/set_specimen_rarity
+        RARITY = exceptional
+    }
+    triggered_country_modifier = {
+        mult = value:historical_item_specimens_modifiers_mult
+        planet_researchers_upkeep_mult = 0.03
+    }
+}

@@ -66,8 +66,20 @@ tech_voidark_precursor_science_nexus = {
 
     weight_modifier = {
         factor = 0.25
-        inline_script = {
-            script = technology/tech_weight_boni/maniacal_or_spark_tech_weight_bonus
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_maniacal }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_2 }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_3 }
+            }
+        }
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius }
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius_2 }
+            }
         }
         inline_script = {
             script = technologies/rare_technologies_weight_modifiers
@@ -101,7 +113,7 @@ tech_voidark_precursor_strategic_coordination = {
 
     potential = {
         is_nomadic = yes
-        has_megacorp = yes
+        has_megacorp_dlc = yes
         xhk_has_worldark_origin = yes
     }
 
@@ -121,8 +133,20 @@ tech_voidark_precursor_strategic_coordination = {
             factor = 6
             has_ascension_perk = ap_eternal_vigilance
         }
-        inline_script = {
-            script = technology/tech_weight_boni/maniacal_or_spark_tech_weight_bonus
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_maniacal }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_2 }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_3 }
+            }
+        }
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius }
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius_2 }
+            }
         }
         inline_script = {
             script = technologies/rare_technologies_weight_modifiers
@@ -155,7 +179,7 @@ tech_voidark_precursor_interstellar_assembly = {
     }
 
     potential = {
-        has_megacorp = yes
+        has_megacorp_dlc = yes
         is_nomadic = yes
         xhk_has_worldark_origin = yes
     }
@@ -169,8 +193,20 @@ tech_voidark_precursor_interstellar_assembly = {
 
     weight_modifier = {
         factor = 0.25
-        inline_script = {
-            script = technology/tech_weight_boni/maniacal_or_spark_tech_weight_bonus
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_maniacal }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_2 }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_3 }
+            }
+        }
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius }
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius_2 }
+            }
         }
         modifier = {
             factor = 0.5
@@ -211,7 +247,7 @@ tech_voidark_precursor_art_installation = {
     }
 
     potential = {
-        has_megacorp = yes
+        has_megacorp_dlc = yes
         is_nomadic = yes
         xhk_has_worldark_origin = yes
     }
@@ -225,8 +261,20 @@ tech_voidark_precursor_art_installation = {
 
     weight_modifier = {
         factor = 0.25
-        inline_script = {
-            script = technology/tech_weight_boni/maniacal_or_spark_tech_weight_bonus
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_maniacal }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_2 }
+                has_trait_in_council = { TRAIT = leader_trait_maniacal_3 }
+            }
+        }
+        modifier = {
+            factor = 2
+            OR = {
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius }
+                has_trait_in_council = { TRAIT = leader_trait_spark_of_genius_2 }
+            }
         }
         modifier = {
             factor = 6
@@ -252,5 +300,25 @@ tech_voidark_precursor_art_installation = {
         }
     }
     ai_weight = {  }
+}
+
+tech_voidark_mbrain_stacking_spinal = {
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = @tier5cost3
+    is_rare = yes
+    weight = 0 #from special project
+    icon = tech_cosmogenesis_crisis_4
+
+    potential = {
+        is_nomadic = yes
+        has_origin = origin_xhk_worldark
+        has_country_flag = voidark_can_research_mbrain_stacking
+    }
+
+    ai_weight = {
+        weight = 100
+    }
 }
 

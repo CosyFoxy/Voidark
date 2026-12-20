@@ -1300,4 +1300,9 @@ spriteTypes = {
         name = "GFX_voidark_sensor_array_se"
         textureFile = gfx/interface/icons/modules/sm_voidark_sensor_array_se.dds
     }
+
+    spriteType = {
+        name = "GFX_voidark_mbrain_spinal"
+        textureFile = gfx/interface/icons/modules/sm_mbrain_spinal.dds
+    }
 }
