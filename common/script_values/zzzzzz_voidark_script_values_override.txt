@@ -495,3 +495,50 @@ xhk_worldark_pilgrim_reach_bonus = {
         mult = @[xhk_worldark_pilgrim_reach_per_100*5]
     }
 }
+
+##### COMPENSATION
+
+# nerfing half of the zone bonuses
+# bonuses are hardcoded in vanilla jobs, so the compensation deposit cancels half of them
+# planet scope, workforce / 100 (including bonus workforce), same as d_giga_job_upkeep
+xhk_worldark_compensation_technicians = {
+    base = 0
+    add = value:count_owned_job_workforce|JOB|technician|
+    add = value:count_owned_job_workforce|JOB|technician_drone|
+    add = value:count_owned_job_workforce|JOB|acot_energyman|
+    add = value:count_owned_job_workforce|JOB|acot_energydrone|
+    add = value:count_owned_job_workforce|JOB|ae_energyman|
+    add = value:count_owned_job_workforce|JOB|ae_energydrone|
+    add = value:count_owned_job_workforce|JOB|phanon_energyman|
+    add = value:count_owned_job_workforce|JOB|phanon_energydrone|
+    add = value:count_owned_job_workforce|JOB|stellarite_energyman|
+    add = value:count_owned_job_workforce|JOB|stellarite_energydrone|
+}
+xhk_worldark_compensation_metallurgists = {
+    base = 0
+    add = value:count_owned_job_workforce|JOB|foundry|
+    add = value:count_owned_job_workforce|JOB|fabricator|
+    add = value:count_owned_job_workforce|JOB|acot_alloyman|
+    add = value:count_owned_job_workforce|JOB|acot_alloydrone|
+    add = value:count_owned_job_workforce|JOB|ae_alloyman|
+    add = value:count_owned_job_workforce|JOB|ae_alloydrone|
+    add = value:count_owned_job_workforce|JOB|phanon_alloyman|
+    add = value:count_owned_job_workforce|JOB|phanon_alloydrone|
+    add = value:count_owned_job_workforce|JOB|stellarite_alloyman|
+    add = value:count_owned_job_workforce|JOB|stellarite_alloydrone|
+}
+xhk_worldark_compensation_soldiers = {
+    base = 0
+    add = value:count_owned_job_workforce|JOB|soldier|
+    add = value:count_owned_job_workforce|JOB|warrior_drone|
+    add = value:count_owned_job_workforce|JOB|knight|
+    add = value:count_owned_job_workforce|JOB|battle_thrall|
+    add = value:count_owned_job_workforce|JOB|aot_dm_soldier|
+    add = value:count_owned_job_workforce|JOB|aot_dm_soldier_drone|
+    add = value:count_owned_job_workforce|JOB|acot_soldier|
+    add = value:count_owned_job_workforce|JOB|acot_soldier_drone|
+    add = value:count_owned_job_workforce|JOB|phanon_soldier|
+    add = value:count_owned_job_workforce|JOB|phanon_soldier_drone|
+    add = value:count_owned_job_workforce|JOB|stellarite_soldier|
+    add = value:count_owned_job_workforce|JOB|stellarite_soldier_drone|
+}

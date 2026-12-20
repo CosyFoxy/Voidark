@@ -4,7 +4,7 @@ triggered_district_planet_modifier = {
         owner = { is_gestalt = no }
     }
     modifier = {
-        job_clerk_add = -25
+        job_technician_add = -25
     }
 }
 triggered_district_planet_modifier = {
@@ -13,6 +13,6 @@ triggered_district_planet_modifier = {
         owner = { is_gestalt = yes }
     }
     modifier = {
-        job_evaluator_add = -25
+        job_technician_drone_add = -25
     }
 }

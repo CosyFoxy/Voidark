@@ -1637,7 +1637,7 @@ zone_voidark_stellarite_amenities_dystopian = {
 
     inline_script = {
         script = voidark/jobs/jobs_add/voidark_politician_jobs_reduce
-        AMOUNT = -25
+        AMOUNT = -150
     }
 
     swap_type = district_voidark_stellarite_amenities_dystopian
